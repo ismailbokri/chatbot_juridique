@@ -1,0 +1,1482 @@
+[
+    {
+        "id": 1,
+        "Question": "Quels sont les sources des obligations en droit tunisien?",
+        "Response": "Les obligations dérivent des conventions et autres déclarations de volonté, des quasi-contrats, des délits et des quasi-délits, selon l'article 1 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 2,
+        "Question": "Quels sont les éléments nécessaires pour que une obligation soit considérée comme valable en vertu du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 2, les éléments nécessaires pour la validité des obligations qui dérivent d'une déclaration de volonté sont la capacité de s'obliger, une déclaration valable de volonté portant sur les éléments essentiels de l'obligation, un objet certain pouvant former objet d'obligation et une cause licite de s'obliger. (Article 2)"
+    },
+    {
+        "id": 3,
+        "Question": "Qui est considéré comme capable d'obliger et de s'obliger en vertu du Code des obligations et des contrats tunisiens ?",
+        "Response": "Toute personne est capable d'obliger et de s'obliger, sauf si elle est déclarée incapable par la loi, comme le précise l'article 3 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 4,
+        "Question": "Les non-musulmans ont-ils les mêmes droits et obligations que les musulmans en ce qui concerne la formation et l'exécution des contrats?",
+        "Response": "Selon l'article 4, la différence du culte ne crée aucune différence entre les musulmans et les non-musulmans, en ce qui concerne la capacité de contracter et les effets des obligations valablement formées par ces derniers et envers eux."
+    },
+    {
+        "id": 5,
+        "Question": "Qui sont les personnes considérées comme absolument incapables de contracter en vertu du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 5, sont considérées comme absolument incapables de contracter les mineurs jusqu'à l'âge de treize ans révolus, les majeurs atteints d'aliénation mentale qui les prive complètement de leurs facultés et les personnes morales que la loi assimile aux mineurs. (Article 5)"
+    },
+    {
+        "id": 6,
+        "Question": "Qui sont les personnes ayant une capacité limitée pour conclure des contrats en vertu du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 6 du Code des obligations et des contrats tunisiens, les personnes ayant une capacité limitée sont les mineurs de 13 à 20 ans non assistés, les interdits pour faiblesse d'esprit ou prodigalité non assistés, les interdits pour insolvabilité déclarée et généralement tous ceux auxquels la loi défend certains contrats."
+    },
+    {
+        "id": 7,
+        "Question": "Quel est l'âge requis pour être considéré comme majeur en Tunisie?",
+        "Response": "Selon l'article 7, est majeur, tout individu de sexe masculin ou féminin âgé de vingt ans révolus. (Article 7)"
+    },
+    {
+        "id": 8,
+        "Question": "Quels sont les recours possibles pour un mineur ou un incapable qui a contracté sans autorisation ?",
+        "Response": "Selon l'article 8, le mineur ou l'incapable peut demander la rescision du contrat, mais ce contrat peut être validé par l'approbation du père, tuteur ou curateur, donnée en la forme requise par la loi. (Article 8 du Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 9,
+        "Question": "Les mineurs et les incapables peuvent-ils prendre des décisions juridiques autonome sans l'accord de leur tuteur ?",
+        "Response": "Oui, selon l'article 9, les mineurs au-dessus de 13 ans et les incapables peuvent améliorer leur situation en acceptant des donations ou des actes gratuits qui les enrichissent ou les libèrent d'une obligation, sans l'assistance de leur père, tuteur ou curateur. (Article 9)"
+    },
+    {
+        "id": 10,
+        "Question": "Le mineur peut-il se dégager de toutes ses obligations contractées pendant sa minorité ?",
+        "Response": "Non, le mineur demeure obligé, toutefois, à concurrence du profit qu'il a retiré de l'obligation, comme le précise l'article 10 du Code des obligations et des contrats tunisiens : 'Le mineur demeure obligé, toutefois, à concurrence du profit qu'il a retiré de l'obligation, dans les conditions déterminées au présent code.' (Article 10)"
+    },
+    {
+        "id": 11,
+        "Question": "Quels sont les engagements que le mineur autorisé à exercer le commerce ou l'industrie est tenu de respecter?",
+        "Response": "Le mineur autorisé à exercer le commerce ou l'industrie est tenu de respecter les engagements qu'il a pris à raison de son commerce, dans les limites de l'autorisation qui lui a été donnée, y compris les actes qui sont nécessaires à l'exercice du commerce qui fait l'objet de l'autorisation. (Article 11)"
+    },
+    {
+        "id": 12,
+        "Question": "Quels sont les effets de la révocation de l'autorisation d'exercer le commerce sur les affaires en cours ?",
+        "Response": "La révocation de l'autorisation d'exercer le commerce n'affecte pas les affaires qui étaient engagées au moment de la révocation, selon l'article 12 qui stipule que 'La révocation n'a point d'effet à l'égard des affaires qui étaient engagées au moment de la révocation.'"
+    },
+    {
+        "id": 13,
+        "Question": "Quel est le degré de responsabilité d'un mineur ou d'un incapable dans l'exécution d'un contrat en Tunisie?",
+        "Response": "Selon l'article 13, le mineur et l'incapable sont toujours obligés, à raison de l'accomplissement de l'obligation par l'autre partie, jusqu'à concurrence du profit qu'ils en ont tiré. Il y a profit lorsqu'ils ont employé ce qu'ils ont reçu en dépenses nécessaires ou utiles ou lorsque la chose existe encore dans leurs patrimoines. (Article 13, Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 14,
+        "Question": "Un contractant capable peut-il invoquer l'incapacité de son cocontractant pour se dégager de ses obligations ?",
+        "Response": "Non, selon l'article 14, le contractant capable de s'obliger ne peut opposer l'incapacité de la partie avec laquelle il a contracté. Cela signifie que le contractant capable assume ses obligations malgré l'incapacité de son cocontractant."
+    },
+    {
+        "id": 15,
+        "Question": "Quels sont les actes que les administrateurs des biens d'un mineur ou incapable ne peuvent pas accomplir sans autorisation préalable du juge compétent?",
+        "Response": "Selon l'article 15, les administrateurs ne peuvent faire aucun acte de disposition sur les biens dont ils ont la gestion qu'après avoir obtenu une autorisation spéciale du juge compétent."
+    },
+    {
+        "id": 16,
+        "Question": "Les actes accomplis par un représentant d'un mineur ou d'une personne morale sont-ils valables même si le représentant n'a pas les mêmes compétences que le mineur ou la personne morale ?",
+        "Response": "Oui, les actes accomplis par un représentant d'un mineur ou d'une personne morale sont valables, sauf pour les actes de pure libéralité, car, selon l'article 16, 'Les actes accomplis dans l'intérêt d’un mineur, d'un interdit ou d'une personne morale, par les personnes qui les représentent, et dans les formes établies par la loi, ont la même valeur que ceux accomplis par les majeurs maîtres de leurs droits.' (Article 16)"
+    },
+    {
+        "id": 17,
+        "Question": "Quels sont les conditions pour que le représentant légal du mineur ou de l'interdit puisse continuer à exercer le commerce pour le compte de ce dernier ?",
+        "Response": "Selon l'article 17, le représentant légal du mineur ou de l'interdit ne peut continuer à exercer le commerce pour le compte de ce dernier que s'il est autorisé par l'autorité compétente, qui ne devra l'accorder que dans l’intérêt manifeste du mineur ou de l'interdit."
+    },
+    {
+        "id": 18,
+        "Question": "Quels sont les éléments qui créent une obligation en vertu du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 18, la simple promesse ne crée point l'obligation. Cela signifie que pour créer une obligation, il est nécessaire de dépasser le stade de la promesse et de remplir les conditions légales pour que l'obligation soit valable. (Article 18)"
+    },
+    {
+        "id": 19,
+        "Question": "Quels sont les effets de la promesse de récompense faite par affiches ou autre moyen de publicité ?",
+        "Response": "La promesse de récompense est considérée comme acceptée par celui qui rapporte l'objet perdu ou accomplit le fait, même sans connaître l'avis, et l'auteur de la promesse est tenu de son côté à accomplir la prestation promise. (Article 19)"
+    },
+    {
+        "id": 20,
+        "Question": "Quels sont les cas où la promesse de récompense ne peut être révoquée ?",
+        "Response": "La promesse de récompense ne peut être révoquée lorsque la révocation survient après l'exécution commencée, conformément à l'article 20 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 21,
+        "Question": "Quel est le mode de répartition de la récompense lorsque plusieurs personnes accomplissent le fait prévu par la promesse de récompense ?",
+        "Response": "Selon l'article 21, si plusieurs personnes ont accompli en même temps le fait prévu par la promesse de récompense, le prix ou récompense promis est partagé entre elles. (Article 21)"
+    },
+    {
+        "id": 22,
+        "Question": "Quel est le moment à partir duquel les engagements sont considérés comme obligatoires dans les obligations unilatérales?",
+        "Response": "Les engagements sont obligatoires dès qu'ils sont parvenus à la connaissance de la partie envers laquelle ils sont pris, selon l'article 22 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 23,
+        "Question": "Quels sont les éléments nécessaires pour que la convention soit considérée comme parfaite ?",
+        "Response": "Selon l'article 23, la convention n'est parfaite que par l'accord des parties sur les éléments essentiels de l'obligation, ainsi que sur toutes les autres clauses licites que les parties considèrent comme essentielles."
+    },
+    {
+        "id": 24,
+        "Question": "Quels sont les effets sur la validité d'un contrat lorsque certaines clauses sont réservées pour un accord ultérieur?",
+        "Response": "Selon l'article 24, le contrat n'est point parfait lorsque les parties ont expressément réservé certaines clauses comme devant former objet d'un accord ultérieur, même si les préliminaires de la convention avaient été rédigés par écrit. L'accord intervenu sur une ou plusieurs clauses ne constitue pas engagement."
+    },
+    {
+        "id": 25,
+        "Question": "Quel est le sort réservé aux réserves ou restrictions non portées à la connaissance de l'autre partie dans le cadre d'une déclaration de volonté?",
+        "Response": "Selon l'Article 25, les réserves ou restrictions qui ne sont pas portées à la connaissance de l'autre partie ne peuvent ni infirmer ni restreindre les effets de la déclaration de volonté telle qu'elle résulte de son expression apparente. Ainsi, si une partie a une réserve ou restriction qui n'a pas été communiquée à l'autre partie, elle ne pourra pas invoquer cette réserve pour contester la validité de la déclaration de volonté."
+    },
+    {
+        "id": 26,
+        "Question": "Quel est le champ d'application des contre-lettres ou déclarations écrites entre les parties contractantes ?",
+        "Response": "Selon l'article 26, les contre-lettres ou déclarations écrites n'ont d'effet qu'entre les parties contractantes et leurs héritiers. Elles ne peuvent être opposées aux tiers, s'ils n'en ont eu connaissance. Ce qui signifie que les tiers, y compris les ayants cause et successeurs à titre particulier, ne peuvent pas être liés par ces éléments."
+    },
+    {
+        "id": 27,
+        "Question": "Quel est le sort d'une offre faite à une personne présente qui n'est pas acceptée immédiatement ?",
+        "Response": "Selon l'article 27, l'offre faite à une personne présente, sans fixation de délais, est non avenue, si elle n'est acceptée sur-le-champ par l'autre partie."
+    },
+    {
+        "id": 28,
+        "Question": "Quel est le moment et le lieu où le contrat est considéré comme parfait dans le cas d'un contrat par correspondance ou par l'intermédiaire d'un messager ?",
+        "Response": "Selon l'article 28, le contrat par correspondance est parfait au moment et dans le lieu où celui qui a reçu l'offre répond en l'acceptant. De même, le contrat par l'intermédiaire d'un messager est parfait au moment et dans le lieu où celui qui a reçu l'offre répond à l'intermédiaire qu'il accepte. (Article 28)"
+    },
+    {
+        "id": 29,
+        "Question": "Quels sont les cas où l'absence de réponse à une proposition vaut consentement ?",
+        "Response": "Selon l'article 29, l'absence de réponse vaut consentement lorsque la proposition se rapporte à des relations d'affaires déjà entamées entre les parties. Cela signifie que si les parties ont déjà des relations commerciales établies, le silence peut être considéré comme un accord."
+    },
+    {
+        "id": 30,
+        "Question": "Jusqu'à quel stade peut-on révoquer une proposition de contrat?",
+        "Response": "Selon l'article 30, la proposition est révocable tant que le contrat n'est point parfait par l'acceptation ou le commencement d'exécution entreprise par l'autre partie. Cela signifie que tant que le contrat n'a pas été définitivement conclu, la partie qui a fait la proposition peut la révoquer."
+    },
+    {
+        "id": 31,
+        "Question": "Quel est le statut d'une réponse conventionnelle ou restrictive à une proposition de contrat?",
+        "Response": "Selon l'article 31 du Code des obligations et des contrats tunisiens, une réponse conventionnelle ou restrictive équivaut au refus de la proposition, accompagnée d'une proposition nouvelle."
+    },
+    {
+        "id": 32,
+        "Question": "Qu'est-ce qui caractérise une réponse conforme aux offres en vertu de l'article 32 du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 32, une réponse est réputée conforme aux offres lorsque celui qui répond dit simplement qu'il accepte ou lorsqu'il dit simplement qu'il exécute le contrat sans faire aucune réserve. (Article 32)"
+    },
+    {
+        "id": 33,
+        "Question": "Quel est le statut de la partie qui fixe un délai pour l'acceptation d'une offre?",
+        "Response": "La partie qui fixe un délai pour l'acceptation d'une offre est engagée envers l'autre partie jusqu'à l'expiration du délai, et est dégagée si une réponse d'acceptation ne lui parvient pas dans le délai fixé. (Article 33)"
+    },
+    {
+        "id": 34,
+        "Question": "Quel est le délai d'engagement d'une personne qui fait une offre par correspondance sans fixer de délai ?",
+        "Response": "L'offrant est engagé jusqu'au moment où une réponse expédiée dans un délai raisonnable devrait lui parvenir régulièrement, sauf si le contraire résulte expressément de la proposition. (Article 34)"
+    },
+    {
+        "id": 35,
+        "Question": "La mort ou l'incapacité du proposant après le départ de la proposition peut-elle empêcher la formation du contrat ?",
+        "Response": "Selon l'article 35, la mort ou l'incapacité de celui qui a fait une offre, lorsqu'elle survient après le départ de la proposition, n'empêche point la perfection du contrat, lorsque celui, auquel elle est adressée, l'a acceptée avant de connaître la mort ou l'incapacité du proposant. (Article 35)"
+    },
+    {
+        "id": 36,
+        "Question": "Quel est le statut de la mise aux enchères dans le contexte d'un contrat ?",
+        "Response": "Selon l'article 36, la mise aux enchères est considérée comme une proposition de contrat, et celui qui offre le dernier prix est réputé l'avoir acceptée si le vendeur accepte le prix offert."
+    },
+    {
+        "id": 37,
+        "Question": "Quels sont les conditions pour engager autrui ou stipuler pour lui ?",
+        "Response": "Selon l'article 37, pour engager autrui ou stipuler pour lui, il est nécessaire d'avoir un pouvoir de représentation en vertu d'un mandat ou de la loi, car 'nul ne peut engager autrui, ni stipuler pour lui, s'il n'a pouvoir de le représenter en vertu d'un mandat ou de la loi.' (Article 37)"
+    },
+    {
+        "id": 38,
+        "Question": "Quels sont les droits du tiers bénéficiaire d'une stipulation pour autrui dans un contrat à titre onéreux ou d'une libéralité?",
+        "Response": "Selon l'article 38, le tiers bénéficiaire peut, en son nom, poursuivre l'exécution de la stipulation contre le promettant, à moins que l'exercice de cette action n'ait été interdit par le contrat ou n'ait été subordonné à des conditions déterminées. (Article 38, alinéa 2)"
+    },
+    {
+        "id": 39,
+        "Question": "Dans quel cas le stipulant peut-il poursuivre l'exécution de l'obligation avec le tiers bénéficiaire ?",
+        "Response": "Selon l'article 39, le stipulant peut poursuivre concurremment avec le tiers bénéficiaire l'exécution de l'obligation, sauf si l'obligation précise que seule le tiers bénéficiaire peut demander l'exécution. (Art. 39 : « ...concurremment avec ce dernier, l'exécution de l'obligation, s'il ne résulte de celle-ci que l'exécution ne peut en être demandée que par le tiers en faveur duquel elle est faite.»)"
+    },
+    {
+        "id": 40,
+        "Question": "Quel est le délai maximal imparti au tiers pour ratifier la convention lorsqu'il est stipulé pour lui sous réserve de ratification ?",
+        "Response": "Le délai maximal imparti au tiers pour ratifier la convention est de quinze jours après la notification de la convention, comme précisé à l'article 40 : « ...et au plus tard quinze jours après la notification de la convention. »"
+    },
+    {
+        "id": 41,
+        "Question": "Quel est le moment à partir duquel la ratification produit ses effets à l'égard des tiers ?",
+        "Response": "La ratification produit ses effets à l'égard des tiers à partir du jour où elle a été donnée, comme le précise l'article 41 : 'elle n'a d'effet à l'égard des tiers qu'à partir du jour où elle a été donnée.'"
+    },
+    {
+        "id": 42,
+        "Question": "Quels sont les conditions pour que le silence soit considéré comme un consentement ou une ratification?",
+        "Response": "Selon l'article 42, le silence peut être considéré comme un consentement ou une ratification si la partie concernée est présente ou dûment informée et qu'elle n'y contredit point sans qu'aucun motif légitime justifie son silence. (Article 42)"
+    },
+    {
+        "id": 43,
+        "Question": "Quels sont les cas dans lesquels le consentement peut être considéré comme annulable?",
+        "Response": "Selon l'article 43, le consentement donné par erreur, surpris par dol ou extorqué par violence est annulable. (Article 43)"
+    },
+    {
+        "id": 44,
+        "Question": "Quels sont les cas où l'erreur de droit peut donner ouverture à la rescision de l'obligation ?",
+        "Response": "Selon l'article 44 du Code des obligations et des contrats tunisiens, l'erreur de droit donne ouverture à la rescision de l'obligation lorsqu'elle en est la cause unique ou principale, ou lorsqu'elle est excusable. (Article 44, alinéas 1 et 2)"
+    },
+    {
+        "id": 45,
+        "Question": "Quels sont les cas où l'erreur de fait peut donner ouverture à la rescision d'un contrat?",
+        "Response": "L'erreur de fait peut donner ouverture à la rescision lorsque celle-ci tombe sur l'identité ou sur l'espèce, ou bien sur la qualité de l'objet qui a été la cause déterminante du consentement. (Article 45)"
+    },
+    {
+        "id": 46,
+        "Question": "Quels sont les cas où l'erreur sur la personne de l'une des parties ou sur sa qualité peut entraîner la résolution du contrat?",
+        "Response": "L'erreur portant sur la personne de l'une des parties ou sur sa qualité ne donne pas ouverture à résolution, sauf le cas où la personne ou sa qualité ont été l'une des causes déterminantes du consentement donné par l'autre partie (Article 46)."
+    },
+    {
+        "id": 47,
+        "Question": "Quel est le sort réservé aux erreurs de calcul dans les contrats en droit tunisien ?",
+        "Response": "Selon l'article 47, les simples erreurs de calcul ne sont pas une cause de résolution, mais elles doivent être rectifiées. Cela signifie que les parties doivent corriger les erreurs de calcul, mais cela ne leur permet pas de se dégager de leurs obligations. (Article 47)"
+    },
+    {
+        "id": 48,
+        "Question": "Quels sont les facteurs que les juges doivent prendre en compte lors de l'appréciation de l'erreur ou de l'ignorance dans un contrat ?",
+        "Response": "Selon l'Article 48, les juges doivent prendre en compte l'âge, le sexe, la condition des personnes et les circonstances de la cause lors de l'appréciation de l'erreur ou de l'ignorance, comme stipulé dans l'article : 'les juges devront toujours avoir égard à l'âge, au sexe, à la condition des personnes et aux circonstances de la cause'."
+    },
+    {
+        "id": 49,
+        "Question": "Dans quel cas une partie peut-elle demander la résolution de l'obligation en raison d'une erreur commise par un intermédiaire ?",
+        "Response": "Selon l'article 49, une partie peut demander la résolution de l'obligation si l'erreur a été commise par l'intermédiaire dont cette partie s'est servie, dans les cas des articles 45-46 ci-dessus, sauf l'application des principes généraux relatifs à la faute et de l'article 457 dans le cas spécial des télégrammes. (Article 49)"
+    },
+    {
+        "id": 50,
+        "Question": "Qu'est-ce qui caractérise la violence en droit des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 50, la violence est 'la contrainte exercée sans l'autorité de la loi, et moyennant laquelle on amène une personne à accomplir un acte qu'elle n'a pas consenti.' (Article 50)."
+    },
+    {
+        "id": 51,
+        "Question": "Quels sont les critères pour que la violence soit considérée comme cause de résiliation d'une obligation?",
+        "Response": "Selon l'article 51, la violence doit être la cause déterminante de l'obligation et doit constituer des faits de nature à produire chez la personne concernée soit une souffrance physique, soit un trouble moral profond, soit la crainte d'exposer sa personne, son honneur ou ses biens à un préjudice notable. (Article 51, Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 52,
+        "Question": "Quels sont les cas où la menace d'exercer des poursuites ou d'autres voies de droit peut donner ouverture à la rescision d'un contrat?",
+        "Response": "Selon l'article 52, la menace d'exercer des poursuites ou d'autres voies de droit ne peut donner ouverture à la rescision que si on a abusé de la position de la partie menacée pour lui extorquer des avantages excessifs ou indus, à moins que ces menaces ne soient accompagnées de faits constituant une violence."
+    },
+    {
+        "id": 53,
+        "Question": "Quel est le cas de figure où la violence peut donner ouverture à la rescision de l'obligation en vertu de l'article 53 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 53, la violence donne ouverture à la rescision de l'obligation, même si elle n'a pas été exercée par celui des contractants au profit duquel la convention a été faite. Cela signifie que la violence peut être invoquée même si elle n'a pas été exercée par la partie qui a bénéficié de la convention."
+    },
+    {
+        "id": 54,
+        "Question": "Quel est le lien de parenté qui permet d'invoquer la violence comme motif de rescision d'un contrat?",
+        "Response": "Selon l'article 54, la violence exercée sur une personne avec laquelle la partie contractante est étroitement liée par le sang, peut donner ouverture à la rescision du contrat. (Article 54)"
+    },
+    {
+        "id": 55,
+        "Question": "Quels sont les éléments qui peuvent transformer la crainte révérencielle en un motif de rescision d'un contrat ?",
+        "Response": "Selon l'article 55, la crainte révérencielle ne donne pas ouverture à rescision à moins que des menaces graves ou des voies de fait se soient ajoutées à cette crainte révérencielle. Il est donc nécessaire que des éléments de pression supplémentaires soient présents pour que la crainte révérencielle devienne un motif de rescision."
+    },
+    {
+        "id": 56,
+        "Question": "Quel est le critère pour déterminer si le dol peut entraîner la rescision d'un contrat?",
+        "Response": "Selon l'article 56, le dol donne ouverture à la rescision lorsque les manœuvres ou les réticences de l'une des parties, de celui qui la représente ou qui est de complicité avec elle, sont de telle nature que, sans ces manœuvres ou ces réticences, l'autre partie n'aurait pas contracté."
+    },
+    {
+        "id": 57,
+        "Question": "Quel est le recours possible en cas de dol portant sur les accessoires de l'obligation qui n'a pas déterminé cette dernière?",
+        "Response": "En cas de dol portant sur les accessoires de l'obligation qui n'a pas déterminé cette dernière, le recours possible est limité aux dommages-intérêts, comme le précise l'article 57 : « Le dol qui porte sur les accessoires de l'obligation et qui ne l'a pas déterminée ne peut donner lieu qu'à des dommages-intérêts. »"
+    },
+    {
+        "id": 58,
+        "Question": "Quels sont les effets sur la validité d'un contrat lorsque l'une des parties contractantes est ivre au moment de la signature ?",
+        "Response": "Selon l'article 58, il y a lieu à rescision lorsque la partie qui a contracté se trouvait dans un état d'ivresse qui a troublé ses facultés. Cela signifie que le contrat peut être annulé si l'une des parties était ivre au moment de la signature."
+    },
+    {
+        "id": 59,
+        "Question": "Quel est le rôle des juges dans l'évaluation des motifs de rescision fondés sur l'état de maladie et autres cas analogues?",
+        "Response": "Selon l'article 59, les motifs de rescision fondés sur l'état de maladie et autres cas analogues sont soumis à l'appréciation des juges, ce qui signifie que les juges ont le pouvoir discrétionnaire d'évaluer ces motifs et de décider si ils constituent un motif valable de rescision. (Article 59)"
+    },
+    {
+        "id": 60,
+        "Question": "Quels sont les cas où la lésion peut donner lieu à la rescision d'un contrat?",
+        "Response": "Selon l'article 60, la lésion ne donne pas lieu à la rescision, à moins qu'elle ne soit causée par le dol de l'autre partie ou de celui qui la représente ou qui a traité pour elle. (Article 60)"
+    },
+    {
+        "id": 61,
+        "Question": "Quels sont les cas où la lésion peut entraîner la rescision d'un contrat en droit tunisien ?",
+        "Response": "Selon l'article 61, la lésion peut entraîner la rescision lorsque la partie lésée est un mineur ou un incapable, même si le contrat a été conclu avec l'assistance d'un tuteur ou d'un conseil judiciaire, et si la différence entre le prix porté au contrat et la valeur effective de la chose est supérieure au tiers. (Article 61)"
+    },
+    {
+        "id": 62,
+        "Question": "Quels sont les éléments qui peuvent former des objets d'obligations en vertu du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 62, seuls les choses, les faits et les droits corporels qui sont dans le commerce peuvent former des objets d'obligations, à condition que la loi ne défende pas expressément de contracter. (Article 62)"
+    },
+    {
+        "id": 63,
+        "Question": "Quels sont les critères de détermination de l'objet de l'obligation en vertu du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 63, la chose qui forme l'objet de l'obligation doit être déterminée au moins quant à son espèce, et la quotité de la chose peut être incertaine pourvu qu'elle puisse être déterminée par la suite. (Article 63)"
+    },
+    {
+        "id": 64,
+        "Question": "Quel est le sort d'une obligation qui a pour objet une chose ou un fait impossible?",
+        "Response": "Selon l'article 64, une obligation qui a pour objet une chose ou un fait impossible est nulle, car elle viole le principe de la possibilité de l'objet de l'obligation. En effet, 'Est nulle, l'obligation qui a pour objet une chose ou un fait impossible, physiquement ou en vertu de la loi.' (Article 64)"
+    },
+    {
+        "id": 65,
+        "Question": "Quels sont les cas où une partie peut être tenue à réparation des dommages en raison de l'impossibilité de l'objet de l'obligation?",
+        "Response": "Selon l'article 65, la partie qui savait ou devait savoir, au moment du contrat, que la prestation était impossible, est tenue à réparation des dommages envers l'autre partie. Article 65."
+    },
+    {
+        "id": 66,
+        "Question": "Pouvez-vous renoncer à une succession non encore ouverte en vertu d'un contrat ?",
+        "Response": "Non, selon l'article 66, on ne peut, à peine de nullité absolue, renoncer à une succession non encore ouverte, même avec le consentement de celui de la succession duquel il s'agit. (Article 66)"
+    },
+    {
+        "id": 67,
+        "Question": "Quels sont les critères pour déclarer une obligation non avenue en vertu de l'article 67 du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 67, l'obligation sans cause, ou fondée sur une cause illicite, est non avenue. La cause est illicite quand elle est contraire aux bonnes mœurs, à l'ordre public ou à la loi. (Article 67)"
+    },
+    {
+        "id": 68,
+        "Question": "Quelle est la présomption qui s'attache à une obligation en l'absence d'expression de sa cause ?",
+        "Response": "Selon l'article 68, toute obligation est présumée avoir une cause certaine et licite, même si elle n'est pas exprimée. (Article 68)"
+    },
+    {
+        "id": 69,
+        "Question": "Quel est le statut de la cause exprimée en l'absence de preuve contraire?",
+        "Response": "La cause exprimée est présumée vraie jusqu'à preuve contraire, conformément à l'article 69 du Code des obligations et des contrats tunisiens qui précise que 'la cause exprimée est présumée vraie jusqu'à preuve contraire'."
+    },
+    {
+        "id": 70,
+        "Question": "Quel est le fardeau de la preuve lorsque la cause exprimée est démontrée fausse ou illicite ?",
+        "Response": "C'est à celui qui soutient que l'obligation a une autre cause licite à le prouver, comme le précise l'article 70. « Lorsque la cause exprimée est démontrée fausse ou illicite, c'est à celui qui soutient que l'obligation à une autre cause licite à le prouver »."
+    },
+    {
+        "id": 71,
+        "Question": "Quel est le devoir de celui qui s'est enrichi aux dépens d'autrui sans juste cause ?",
+        "Response": "Celui qui s'est enrichi aux dépens d'autrui sans juste cause est tenu de restituer la chose ou la valeur à celui qui a subi la perte, comme le précise l'article 71 : 'Celui qui a reçu ou se trouve posséder une chose, ou autre valeur appartenant à autrui, sans une cause qui justifie cet enrichissement, est tenu de la restituer à celui aux dépens duquel il s'est enrichi.'"
+    },
+    {
+        "id": 72,
+        "Question": "Quels sont les critères pour être tenu d'indemniser autrui en cas de profit illicite?",
+        "Response": "Selon l'article 72, 'Celui qui, de bonne foi, a retiré un profit du travail ou de la chose d'autrui, sans une cause qui justifie ce profit, est tenu d'indemniser celui aux dépends duquel il s'est enrichi dans la mesure où il a profité de son fait ou de sa chose.' Ainsi, il est nécessaire de démontrer que le profit a été retiré sans cause justificative et que l'autre partie a subi un préjudice pour être tenu d'indemniser."
+    },
+    {
+        "id": 73,
+        "Question": "Quels sont les cas où le payeur par erreur ne peut pas demander restitution au bénéficiaire du paiement ?",
+        "Response": "Selon l'article 73, le payeur par erreur ne peut pas demander restitution au bénéficiaire du paiement si ce dernier, de bonne foi, a détruit ou annulé le titre, s'est privé des garanties de sa créance ou a laissé son action se prescrire contre le véritable débiteur. (Article 73)"
+    },
+    {
+        "id": 74,
+        "Question": "Quels sont les conditions pour écarter la répétition d'une somme versée?",
+        "Response": "Selon l'article 74, il n'y a pas lieu de répétition lorsque le paiement a été fait volontairement et en connaissance de cause, c'est-à-dire que le payeur savait ne pas être tenu de payer. Il est donc important de vérifier si ces conditions sont remplies avant de réclamer une répétition."
+    },
+    {
+        "id": 75,
+        "Question": "Dans quel cas le paiement peut-il être répété en vertu de l'article 75 du Code des obligations et des contrats tunisiens?",
+        "Response": "Le paiement peut être répété si la cause future pour laquelle il a été effectué ne s'est pas réalisée ou si la cause déjà existante a cessé d'exister, comme le précise l'article 75 : « On peut répéter celui qui a été payé pour une cause future qui ne s'est pas réalisée ou pour une cause déjà existante, mais qui a cessé d'exister. » (Article 75)."
+    },
+    {
+        "id": 76,
+        "Question": "Quels sont les cas où il n'y a pas lieu de répétition de ce qui a été payé pour une cause future qui ne s'est pas réalisée ?",
+        "Response": "Selon l'article 76, il n'y a pas lieu de répétition de ce qui a été payé pour une cause future qui ne s'est pas réalisée, lorsque celui qui a payé savait déjà que la réalisation était impossible, ou lorsqu'il en a empêché la réalisation. (Article 76)"
+    },
+    {
+        "id": 77,
+        "Question": "Quels sont les cas où une somme payée peut être répétée ?",
+        "Response": "Une somme payée pour une cause contraire à la loi, à l'ordre public ou aux bonnes mœurs peut être répétée, comme le précise l'article 77 : « Ce qui a été payé pour une cause contraire à la loi, à l'ordre public ou aux bonnes mœurs, peut être répété. »"
+    },
+    {
+        "id": 78,
+        "Question": "Quel est le sort du paiement fait en exécution d'une dette prescrite ou d'une obligation morale lorsque le payeur avait la capacité d'aliéner à titre gratuit?",
+        "Response": "Selon l'article 78, il n'y a pas lieu à répétition lorsque celui qui a payé avait la capacité d'aliéner à titre gratuit, même si le payeur croyait par erreur qu'il était tenu de payer ou qu'il ignorait le fait de la prescription."
+    },
+    {
+        "id": 79,
+        "Question": "Quels sont les actes qui équivalent au paiement dans le Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 79, la dation en paiement, la constitution d'une sûreté, la délivrance d'une reconnaissance de dette ou d'un autre titre ayant pour but de prouver l'existence ou la libération d'une obligation, équivalent au paiement. (Article 79)"
+    },
+    {
+        "id": 80,
+        "Question": "Quels sont les obligations du détenteur de mauvaise foi en cas d'enrichissement indû au préjudice d'autrui ?",
+        "Response": "Le détenteur de mauvaise foi est tenu de restituer les fruits, accroissements et bénéfices qu'il a perçus à partir du jour du paiement ou de l'indue réception, et ceux qu'il aurait dû percevoir s'il avait bien administré. (Article 80)"
+    },
+    {
+        "id": 81,
+        "Question": "Quel est le niveau de responsabilité de celui qui a reçu de bonne foi une chose qu'il a ensuite vendue ?",
+        "Response": "Celui qui a reçu de bonne foi n'est tenu qu'à restituer le prix de vente ou à céder les actions qu'il a contre l'acheteur, si celui-ci était encore de bonne foi au moment de la vente. (Article 81)"
+    },
+    {
+        "id": 82,
+        "Question": "Quel est le critère pour établir la responsabilité de l'auteur d'un dommage?",
+        "Response": "Selon l'article 82, le critère est que le fait de l'auteur doit être la cause directe du dommage matériel ou moral subi par autrui, et qu'il doit être établi que ce fait en est la cause directe. « ...lorsqu'il est établi que ce fait en est la cause directe » (Article 82)."
+    },
+    {
+        "id": 83,
+        "Question": "Qu'est-ce qui constitue la faute dans le cadre de la responsabilité civile, selon l'article 83 du Code des obligations et des contrats tunisiens?",
+        "Response": "La faute consiste soit à omettre ce qu'on était tenu de faire, soit à faire ce dont on était tenu de s'abstenir, sans intention de causer un dommage, comme le précise l'article 83. Cette définition de la faute est essentielle pour déterminer la responsabilité civile."
+    },
+    {
+        "id": 84,
+        "Question": "Quelle est la responsabilité encourue par l'Etat et les administrations publiques en cas de fautes de leurs représentants ou agents ?",
+        "Response": "Selon l'article 84, la responsabilité de l'Etat et des administrations publiques est engagée pour les faits ou les fautes imputables à leurs représentants, agents et fonctionnaires dans l'exercice de leurs fonctions, sans préjudice de la responsabilité directe de ces derniers envers les parties lésées."
+    },
+    {
+        "id": 85,
+        "Question": "Quel est le régime de responsabilité applicable aux fonctionnaires ou employés publics en cas de dommage causé à autrui dans l'exercice de leurs fonctions?",
+        "Response": "Selon l'Article 85, le fonctionnaire ou employé public est tenu de réparer le dommage causé à autrui si son dol ou sa faute lourde en sont la cause directe. En cas de faute simple, les parties lésées n'ont action contre le fonctionnaire qu'à défaut de tout autre moyen de se faire indemniser."
+    },
+    {
+        "id": 86,
+        "Question": "Quel est le régime de responsabilité applicable au fonctionnaire de l'ordre judiciaire en cas de forfaiture à ses devoirs?",
+        "Response": "Selon l'article 86, le fonctionnaire de l'ordre judiciaire qui forfait aux devoirs de sa charge en répond civilement envers la partie lésée, dans le cas où, d'après la loi pénale, il y a lieu à prise à partie contre lui."
+    },
+    {
+        "id": 87,
+        "Question": "Quels sont les critères pour engager la responsabilité de celui qui répand des faits nuisibles à autrui ?",
+        "Response": "Selon l'article 87, la responsabilité est engagée si celui qui répand des faits nuisibles savait ou devait savoir la fausseté des faits imputés, comme le précise l'article : 'lorsqu'il savait ou devait savoir la fausseté des faits imputés'."
+    },
+    {
+        "id": 88,
+        "Question": "Quels sont les cas où une personne qui fournit des renseignements erronés n'est pas responsable envers la personne concernée ?",
+        "Response": "Selon l'article 88, une personne qui fournit des renseignements erronés de bonne foi et sans faute lourde ou imprudence grave n'est pas responsable envers la personne concernée si elle avait un intérêt légitime à obtenir ces renseignements (alinéa 1) ou si elle était tenue de communiquer ces informations en vertu de ses rapports d'affaires ou d'une obligation légale (alinéa 2)."
+    },
+    {
+        "id": 89,
+        "Question": "Quels sont les cas où un simple conseil ou une recommandation peut engager la responsabilité de son auteur?",
+        "Response": "Selon l'article 89, un simple conseil ou une recommandation peut engager la responsabilité de son auteur si ce conseil a été donné dans le but de tromper l'autre partie (alinéa 1), si une faute lourde a été commise en raison des fonctions de l'auteur (alinéa 2), ou si l'auteur a garanti le résultat de l'affaire (alinéa 3)."
+    },
+    {
+        "id": 90,
+        "Question": "Quels sont les actes qui peuvent donner lieu à des dommages-intérêts pour contrefaçon de marque ou de produit ?",
+        "Response": "Selon l'article 90, peuvent donner lieu à des dommages-intérêts le fait d'apposer ou de faire apparaître le nom ou la marque de fabrique d'un autre fabricant ou producteur sur des objets fabriqués ou des produits industriels ou agricoles, ainsi que le fait d'apposer le nom, la marque de fabrique ou l'étiquette d'un fabricant sans y être autorisé. (Article 90)"
+    },
+    {
+        "id": 91,
+        "Question": "Quel est le sort réservé au marchand qui expose en vente ou met en circulation des objets marqués de noms supposés ou altérés?",
+        "Response": "Le marchand supportera les effets civils de la poursuite et n'aura aucun recours contre son vendeur ou mandant pour se faire indemniser des condamnations prononcées contre lui, comme le précise l'article 91 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 92,
+        "Question": "Quels sont les actes de concurrence déloyale qui peuvent donner lieu à des dommages-intérêts en vertu du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 92, les actes de concurrence déloyale qui peuvent donner lieu à des dommages-intérêts incluent notamment l'utilisation d'un nom ou d'une marque similaire à ceux appartenant légalement à une autre entreprise, l'utilisation d'une enseigne ou d'un emblème identique à celui d'un autre commerçant, ou encore l'ajout de mots tels que 'façon de...' pour induire le public en erreur. (Article 92, 1), 2) et 3))"
+    },
+    {
+        "id": 93,
+        "Question": "Quels sont les cas où une personne n'est pas tenue responsable des préjudices causés par les malades et les handicapés mentaux qui cohabitent avec elle ?",
+        "Response": "Selon l'article 93, une personne n'est pas tenue responsable si elle a pourvu les malades et les handicapés mentaux de la surveillance requise, si elle ignorait l'état grave de la victime, ou si l'accident est survenu suite à une faute de victime. (Article 93, Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 94,
+        "Question": "Quels sont les critères pour échapper à la responsabilité solidaire des parents en cas d'acte préjudiciable émanant de leur enfant?",
+        "Response": "Selon l'article 93 bis, les parents peuvent échapper à la responsabilité solidaire si l'un d'eux prouve qu'il a pourvu l'enfant de la surveillance requise et que le préjudice résulte d'une faute de la victime. (Article 93 bis, Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 95,
+        "Question": "Quels sont les moyens pour un propriétaire d'animaux de se dégager de sa responsabilité en cas de dommage causé par son animal ?",
+        "Response": "Selon l'article 94, le propriétaire d'un animal peut se dégager de sa responsabilité si « il a pris les précautions nécessaires pour l'empêcher de nuire ou pour le surveiller » ou si « l'accident provient d'un cas fortuit ou de force majeure, ou de la faute de celui qui en a été victime ». Article 94."
+    },
+    {
+        "id": 96,
+        "Question": "Quels sont les cas où le propriétaire d'un fonds peut être tenu responsable des dégâts causés par des animaux qui s'y trouvent ?",
+        "Response": "Selon l'article 95, le propriétaire d'un fonds peut être tenu responsable des dégâts causés par des animaux qui s'y trouvent si le fonds est destiné à élever ou à entretenir ces animaux, notamment s'il s'agit d'une garenne, d'un bois, d'un parc ou de ruches, ou si le fonds est spécialement destiné à la chasse. (Article 95)"
+    },
+    {
+        "id": 97,
+        "Question": "Quels sont les éléments de preuve que doit apporter la personne responsable pour échapper à la responsabilité en cas de dommage causé par les choses qu'elle a sous sa garde ?",
+        "Response": "Selon l'article 96, la personne responsable doit démontrer que 'il a fait tout ce qui était nécessaire afin d'empêcher le dommage' et que 'le dommage dépend, soit d'un cas fortuit, soit d'une force majeure, soit de la faute de celui qui en est victime'. (Article 96)"
+    },
+    {
+        "id": 98,
+        "Question": "Qui est responsable en cas de dommage causé par l'écroulement ou la ruine partielle d'un édifice ou autre construction?",
+        "Response": "Selon l'article 97, le propriétaire d'un édifice ou autre construction est responsable du dommage causé par son écroulement ou par sa ruine partielle, lorsque l'un ou l'autre est arrivé par suite de vétusté, par défaut d'entretien, ou par le vice de la construction."
+    },
+    {
+        "id": 99,
+        "Question": "Quels sont les moyens de prévention que peut exiger le propriétaire d'un immeuble voisin en cas de risque d'écroulement ou de ruine partielle d'un édifice adjacent?",
+        "Response": "Selon l'article 98, le propriétaire d'un immeuble voisin peut exiger que le propriétaire de l'édifice prenne 'les mesures nécessaires afin de prévenir la ruine'. Cela signifie que le propriétaire de l'édifice voisin a le droit d'exiger des actions concrètes pour éviter la ruine ou l'écroulement de l'édifice adjacent. (Article 98)"
+    },
+    {
+        "id": 100,
+        "Question": "Les propriétaires d'établissements insalubres ou incommodes peuvent-ils invoquer l'autorisation des pouvoirs compétents pour se soustraire à la demande de suppression ou de modification de leur établissement ?",
+        "Response": "Non, l'autorisation des pouvoirs compétents ne fait pas obstacle à l'exercice de l'action des voisins, comme le précise l'article 99 : 'l'autorisation des pouvoirs compétents ne saurait faire obstacle à l'exercice de cette action.'"
+    },
+    {
+        "id": 101,
+        "Question": "Quels sont les dommages que les voisins ne peuvent pas réclamer en vertu de l'article 100 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 100, les voisins ne peuvent pas réclamer la suppression des dommages qui dérivent des obligations ordinaires du voisinage, tels que la fumée qui s'échappe des cheminées et autres incommodités qui ne peuvent être évitées, et ne dépassent pas la mesure ordinaire. (Article 100)"
+    },
+    {
+        "id": 102,
+        "Question": "Est-ce que l'acquittement d'un prévenu dans une affaire pénale signifie que la victime ne peut pas demander des dommages et intérêts pour les préjudices subis ?",
+        "Response": "Non, selon l'article 101, l'acquittement prononcé par un tribunal pénal ne préjuge pas la question des dommages civils résultant du fait qui a donné lieu aux poursuites."
+    },
+    {
+        "id": 103,
+        "Question": "L'état d'ivresse volontaire entraîne-t-il une responsabilité civile pour les dommages causés à autrui ?",
+        "Response": "Oui, l'état d'ivresse volontaire n'empêche pas la responsabilité civile dans les obligations dérivant des délits et quasi-délits. (Article 102)"
+    },
+    {
+        "id": 104,
+        "Question": "Quels sont les critères pour déterminer la responsabilité civile lorsqu'une personne exerce un droit qui cause un dommage à autrui?",
+        "Response": "Selon l'article 103, il y a lieu à responsabilité civile si l'exercice du droit est de nature à causer un dommage notable à autrui et que ce dommage peut être évité ou supprimé, sans inconvénient grave pour l'ayant droit, et que l'on n'a pas pris les mesures nécessaires pour le prévenir ou le faire cesser. (Article 103 du Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 105,
+        "Question": "Quels sont les cas d'exonération de responsabilité civile prévus par le Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 104, il n'y a pas lieu à responsabilité civile dans le cas de légitime défense ou lorsque le dommage a été produit par une cause purement fortuite ou de force majeure qui n'a été ni précédée, ni accompagnée, d'un fait imputable au défendeur."
+    },
+    {
+        "id": 106,
+        "Question": "Quels sont les cas où un mineur peut être tenu responsable civilement des dommages causés par ses actes ?",
+        "Response": "Selon l'article 105, un mineur peut être tenu responsable civilement du dommage causé par son fait si 'il possède le degré de discernement nécessaire pour apprécier les conséquences de ses actes'."
+    },
+    {
+        "id": 107,
+        "Question": "Les sourds-muets et les infirmes sont-ils exonérés de responsabilité en cas de dommages causés à autrui ?",
+        "Response": "Non, ils ne sont pas exonérés de responsabilité si « ils possèdent le degré de discernement nécessaire pour apprécier les conséquences de leurs actes » (Article 106)."
+    },
+    {
+        "id": 108,
+        "Question": "Quels sont les éléments constitutifs des dommages dans le cas de délits et de quasi-délits selon l'article 107 du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 107, les dommages comprennent la perte effective éprouvée par le demandeur, les dépenses nécessaires qu'il a dû ou devait faire afin de réparer les suites de l'acte commis à son préjudice ainsi que les gains dont il est privé dans la mesure normale en conséquence de cet acte. (Article 107)"
+    },
+    {
+        "id": 109,
+        "Question": "Quelle est la responsabilité de chaque personne impliquée dans un dommage causé par plusieurs personnes agissant de concert ?",
+        "Response": "Chacune des personnes impliquées est tenue solidairement des conséquences du dommage, sans distinction de leur rôle (instigateurs, complices ou auteurs principaux), comme le précise l'article 108 : 'Si le dommage est causé par plusieurs personnes agissant de concert, chacune d'elles est tenue solidairement des conséquences, sans distinguer si elles ont agi comme instigateurs, complices ou auteurs principaux.'"
+    },
+    {
+        "id": 110,
+        "Question": "Comment le droit tunisien règle-t-il les cas où il est impossible de déterminer l'auteur d'un dommage ou la proportion de responsabilité entre plusieurs personnes?",
+        "Response": "Selon l'article 109, la règle établie par l'article 108 s'applique dans ces cas, ce qui signifie que les personnes qui doivent répondre du dommage sont considérées comme solidairement responsables. (Article 109)"
+    },
+    {
+        "id": 111,
+        "Question": "Quel est le degré de responsabilité des héritiers dans le cas de délits et quasi-délits ?",
+        "Response": "Selon l'article 114, l'héritier est tenu des mêmes obligations que son auteur et doit restituer les fruits qu'il a perçus depuis le jour où la chose lui est parvenue. Il est également tenu, comme son auteur, du cas fortuit et de la force majeure."
+    },
+    {
+        "id": 112,
+        "Question": "Quel est le délai de prescription pour l'action en indemnité en cas de délit ou quasi-délit en vertu du Code des obligations et des contrats tunisiens ?",
+        "Response": "Le délai de prescription pour l'action en indemnité en cas de délit ou quasi-délit est de trois ans à partir du moment où la partie lésée a eu connaissance du dommage et de celui qui est tenu d'en répondre, et en tout cas de quinze ans à partir du moment où le dommage a eu lieu. (Article 115)"
+    },
+    {
+        "id": 113,
+        "Question": "Qu'est-ce qui caractérise une condition dans le cadre d'un contrat en droit tunisien?",
+        "Response": "Selon l'article 116, la condition est une déclaration de volonté qui fait dépendre d'un événement futur et incertain, soit l'existence de l'obligation, soit son extinction. Cela signifie que l'événement doit être à la fois futur et incertain pour être considéré comme une condition."
+    },
+    {
+        "id": 114,
+        "Question": "Quels sont les effets juridiques d'une condition impossible, contraire aux bonnes mœurs ou à la loi dans un contrat?",
+        "Response": "Selon l'article 117, une condition impossible, contraire aux bonnes mœurs ou à la loi rend nulle l'obligation qui en dépend, et cette nullité n'est pas annulée même si la condition devient possible par la suite. (Article 117)"
+    },
+    {
+        "id": 115,
+        "Question": "Quelle est la portée de la nullité d'une obligation en raison d'une condition restrictive des droits et libertés fondamentaux?",
+        "Response": "Selon l'article 118, une condition qui restreint ou interdit l'exercice des droits et facultés appartenant à une personne humaine, tels que le droit de se marier ou d'exercer ses droits civils, est nulle et rend nulle l'obligation qui en dépend. Cependant, cette disposition ne s'applique pas si une partie s'interdit d'exercer une certaine industrie, pendant un temps ou dans un rayon déterminé, comme le précise l'article."
+    },
+    {
+        "id": 116,
+        "Question": "Quels sont les effets de la nullité d'une condition incompatible avec la nature de l'acte qui la contient ?",
+        "Response": "Selon l'article 119, la condition incompatible avec la nature de l'acte auquel elle est ajoutée est nulle et rend nulle l'obligation qui en dépend. Cependant, cette obligation peut être validée si la partie en faveur de laquelle la condition a été apposée renonce expressément à s'en prévaloir. (Article 119)"
+    },
+    {
+        "id": 117,
+        "Question": "Quels sont les critères pour déclarer une condition nulle et non avenue dans un contrat ?",
+        "Response": "Selon l'article 120, une condition est nulle et non avenue si elle ne présente aucune utilité appréciable, soit pour son auteur ou pour toute personne, soit relativement à la matière de l'obligation. Article 120."
+    },
+    {
+        "id": 118,
+        "Question": "Quels sont les cas où la réserve de faculté de déclarer si l'on entend tenir le contrat ou le résilier est interdite?",
+        "Response": "La réserve de faculté de déclarer si l'on entend tenir le contrat ou le résilier est interdite dans la reconnaissance de dette, la donation et la remise de dette, comme le précise l'article 121 : 'Cette réserve ne peut être stipulée dans la reconnaissance de dette, dans la donation et dans la remise de dette.'"
+    },
+    {
+        "id": 119,
+        "Question": "Quel est le délai dans lequel une partie peut exiger que l'autre contractante déclare sa décision si le délai n'est pas déterminé?",
+        "Response": "Selon l'article 122, 'chacune des parties peut exiger que l'autre contractante déclare sa décision dans un délai raisonnable'. Cela signifie que dans l'absence d'un délai déterminé, les parties peuvent convenir d'un délai raisonnable pour prendre une décision."
+    },
+    {
+        "id": 120,
+        "Question": "Quels sont les effets d'une déclaration de résiliation du contrat par une partie après l'expiration du délai?",
+        "Response": "Si la partie déclare formellement sa volonté de se retirer du contrat, la convention est réputée non avenue, comme le précise l'article 123 : 'Si, au contraire, elle déclare formellement à l'autre partie sa volonté de se retirer du contrat, la convention est réputée non avenue.' (Article 123)"
+    },
+    {
+        "id": 121,
+        "Question": "Quels sont les droits des héritiers en cas de décès de la partie qui s'est réservée la faculté de résiliation d'un contrat ?",
+        "Response": "Selon l'article 124, les héritiers ont la faculté de maintenir ou de résilier le contrat pour le temps qui restait encore à leur auteur. En cas de désaccord, les héritiers qui voudront maintenir le contrat ne pourront contraindre les autres à l'accepter, mais ils pourront prendre tout le contrat à leur compte personnel."
+    },
+    {
+        "id": 122,
+        "Question": "Quel est le rôle du curateur ad hoc dans le cas où la partie qui s'est réservé la faculté de résiliation tombe en démence ou est atteinte d'une autre cause d'incapacité?",
+        "Response": "Selon l'article 125, le curateur ad hoc nommé par le tribunal décide, avec l'autorisation du tribunal, s'il y a lieu d'accepter ou de résilier le contrat, selon que l'intérêt de l'incapable l'exigera. (Article 125)"
+    },
+    {
+        "id": 123,
+        "Question": "Quel est le sort d'une obligation contractée sous condition suspensive lorsque le délai imparti pour la réalisation de cette condition est expiré sans que l'événement ne soit arrivé ?",
+        "Response": "Lorsque le délai imparti pour la réalisation de la condition suspensive est expiré sans que l'événement ne soit arrivé, la condition est censée défaillie et le tribunal ne pourra accorder aucune prorogation de délai. (Article 126)"
+    },
+    {
+        "id": 124,
+        "Question": "Quels sont les critères pour déterminer si une condition suspensive négative est accomplie?",
+        "Response": "Selon l'article 127, une condition suspensive négative est accomplie lorsque le temps fixé est expiré sans que l'événement n'arrive, ou si, avant le terme, il est certain que l'événement n'arrivera pas, ou encore si, en l'absence de temps déterminé, il est certain que l'événement n'arrivera pas. (Article 127)"
+    },
+    {
+        "id": 125,
+        "Question": "Quel est le sort d'une condition qui dépend du concours d'un tiers ou d'un fait du créancier lorsque ce dernier ne s'exécute pas?",
+        "Response": "Selon l'article 128, la condition est censée défaillie, même si l'empêchement est indépendant de la volonté du créancier. En effet, l'article précise que 'la condition qui dépend pour son accomplissement du concours d'un tiers ou d'un fait du créancier est censée défaillie, lorsque le tiers refuse son concours, ou que le créancier n'accomplit pas le fait prévu, même lorsque l'empêchement est indépendant de sa volonté.' (Article 128)"
+    },
+    {
+        "id": 126,
+        "Question": "Quels sont les effets de la perte ou de la détérioration de la chose qui fait l'objet de l'obligation subordonnée à une condition suspensive?",
+        "Response": "L'effet de la perte ou de la détérioration de la chose qui fait l'objet de l'obligation subordonnée à une condition suspensive dépend de la faute ou du fait du débiteur. Si la chose a péri entièrement sans la faute ou le fait du débiteur, l'accomplissement de la condition demeure sans objet, et l'obligation sera considérée comme non avenue (Article 129)."
+    },
+    {
+        "id": 127,
+        "Question": "Quel est le sort des fruits et accroissements en cas de réalisation de la condition résolutoire?",
+        "Response": "Selon l'article 130, le créancier ne doit pas restituer les fruits et accroissements en cas de réalisation de la condition résolutoire. Toute stipulation qui l'obligerait à restituer les fruits est non avenue."
+    },
+    {
+        "id": 128,
+        "Question": "Quels sont les cas où une condition est considérée comme accomplie, même si l'événement n'a pas eu lieu ?",
+        "Response": "Selon l'article 131, la condition est réputée accomplie lorsque le débiteur, obligé sous condition, en a sans droit empêché l'événement ou est en demeure de l'accomplir. Cela signifie que si le débiteur a empêché l'événement de se produire ou est en mesure de l'accomplir, la condition est considérée comme accomplie, même si l'événement n'a pas eu lieu."
+    },
+    {
+        "id": 129,
+        "Question": "Quels sont les cas où une condition accomplie ne produit aucun effet dans un contrat?",
+        "Response": "Selon l'article 132, la condition accomplie ne produit aucun effet lorsque l'événement a eu lieu par le dol de celui qui était intéressé à ce que la condition s'accomplit. Autrement dit, si la partie intéressée a frauduleusement provoqué l'événement pour faire aboutir la condition, celle-ci ne sera pas prise en compte."
+    },
+    {
+        "id": 130,
+        "Question": "Quel est l'effet de la condition accomplie sur l'obligation contractée?",
+        "Response": "La condition accomplie a un effet rétroactif au jour où l'obligation a été contractée, si cela résulte de la volonté des parties ou de la nature de l'obligation à laquelle on a entendu lui donner cet effet. (Article 133)"
+    },
+    {
+        "id": 131,
+        "Question": "Quels sont les effets des actes accomplis par l'obligé avant et après l'événement de la condition suspensive sur les droits du créancier?",
+        "Response": "Avant l'événement de la condition, l'obligé ne peut accomplir aucun acte qui empêche ou rende plus difficile l'exercice des droits du créancier (Article 134). Après l'événement de la condition, les actes accomplis par l'obligé sont résolus si ils portent préjudice au créancier, sauf les droits régulièrement acquis par les tiers de bonne foi (Article 134)."
+    },
+    {
+        "id": 132,
+        "Question": "Quels sont les actes que le créancier peut accomplir avant l'accomplissement de la condition pour protéger son droit ?",
+        "Response": "Selon l'article 135, le créancier peut faire tous les actes conservatoires de son droit, et même requérir la saisie-arrêt sur les biens du débiteur, s'il y a péril en la demeure."
+    },
+    {
+        "id": 133,
+        "Question": "Quel est le délai d'exécution d'une obligation qui n'a pas d'échéance déterminée?",
+        "Response": "Selon l'article 136, l'obligation doit être immédiatement exécutée, à moins que le terme ne résulte de la nature de l'obligation, de la manière ou du lieu indiqué pour son exécution. Dans ces cas, le terme sera fixé par le tribunal."
+    },
+    {
+        "id": 134,
+        "Question": "Quels sont les cas où le juge peut accorder un délai de grâce au débiteur en vertu de l'article 137 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 137, le juge peut accorder un délai de grâce au débiteur si ce dernier justifie que ce terme favorise sa libération en lui permettant de conclure un emprunt à meilleures conditions, ou également si l'inexécution de son obligation provient de circonstances indépendantes de sa volonté. (Article 137, alinéa 3)"
+    },
+    {
+        "id": 135,
+        "Question": "Quels sont les cas où une obligation est considérée comme nulle en vertu du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 138, l'obligation est nulle lorsque le terme a été remis à la volonté du débiteur ou dépend d'un fait dont l'accomplissement est remis à sa volonté. En d'autres termes, si le débiteur a le pouvoir de décider de l'exécution ou non de l'obligation, celle-ci est considérée comme nulle."
+    },
+    {
+        "id": 136,
+        "Question": "Quelle est la date de départ du terme dans un contrat si les parties n'ont pas défini une autre date ?",
+        "Response": "Selon l'article 139, le terme commence à partir de la date du contrat, si les parties ou la loi n'ont déterminé une autre date."
+    },
+    {
+        "id": 137,
+        "Question": "Quel est le jour à partir duquel on commence à compter un terme dans le Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 140, le jour à partir duquel on commence à compter n'est pas compris dans le terme. Cela signifie que le terme commence à courir le lendemain du jour de départ. (Article 140, Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 138,
+        "Question": "Comment doit-on comprendre les périodes de temps exprimées en semaines, mois ou années dans un contrat en droit tunisien ?",
+        "Response": "Selon l'article 141, une semaine correspond à 7 jours entiers, un mois à 30 jours entiers et une année à 365 jours entiers. (Article 141, Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 139,
+        "Question": "Quel est le jour du mois qui correspond à la notion de 'milieu du mois' selon le Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'Article 142, le milieu du mois correspond au 15e jour du mois. ('par milieu ou moitié du mois, le quinzième jour')."
+    },
+    {
+        "id": 140,
+        "Question": "Quel est le jour qui est considéré comme échéance lorsque le terme correspond à un jour férié légal ?",
+        "Response": "Selon l'article 143, le jour suivant non férié est substitué au jour de l'échéance. En d'autres termes, si l'échéance tombe un jour férié légal, c'est le jour suivant qui sera considéré comme échéance. (Article 143)"
+    },
+    {
+        "id": 141,
+        "Question": "Quel est le rôle joué par le terme suspensif et le terme résolution dans les contrats ?",
+        "Response": "Selon l'article 144, le terme suspensif produit les effets de la condition suspensive, tandis que le terme résolution produit les effets de la condition résolutoire. Cela signifie que le terme suspensif rend la réalisation du contrat dépendante d'une condition, tandis que le terme résolution permet la résiliation du contrat si une condition n'est pas remplie. (Article 144)"
+    },
+    {
+        "id": 142,
+        "Question": "Le débiteur peut-il payer avant l'échéance si l'obligation ne concerne pas du numéraire ?",
+        "Response": "Selon l'article 145, le débiteur ne peut pas payer avant l'échéance si l'obligation ne concerne pas du numéraire, à moins que le créancier n'y consente ; comme le précise l'article : « Lorsque l'obligation n'a pas pour objet du numéraire, le créancier n'est tenu de recevoir le paiement avant l'échéance que s'il y consent »."
+    },
+    {
+        "id": 143,
+        "Question": "Le débiteur peut-il récupérer l'argent qu'il a payé d'avance si le terme n'était pas encore échu?",
+        "Response": "Non, le débiteur ne peut pas récupérer l'argent qu'il a payé d'avance, même s'il ignorait l'existence du terme, comme l'indique l'article 146 : « Le débiteur ne peut répéter ce qu'il a payé d'avance, même lorsqu'il ignorait l'existence du terme. »"
+    },
+    {
+        "id": 144,
+        "Question": "Quel est le sort de l'obligation initiale si le paiement fait avant le terme est déclaré nul ou révoqué et que les sommes payées sont restituées ?",
+        "Response": "Selon l'article 147, l'obligation renaît et le débiteur peut invoquer le bénéfice du terme stipulé pour le temps qui restait à accomplir. « L'obligation renaît, et dans ce cas le débiteur peut invoquer le bénéfice du terme stipulé, pour le temps qui restait à accomplir »."
+    },
+    {
+        "id": 145,
+        "Question": "Quels sont les moyens que le créancier peut prendre pour préserver ses droits avant l'échéance du terme?",
+        "Response": "Selon l'article 148, le créancier peut prendre toutes mesures conservatoires de ses droits, telles que demander caution ou autre sûreté, ou procéder par la voie de la saisie conservatoire, lorsqu'il a de justes motifs de craindre la déconfiture du débiteur, ou sa fuite. (Article 148)"
+    },
+    {
+        "id": 146,
+        "Question": "Quels sont les cas où le débiteur perd le bénéfice du terme ?",
+        "Response": "Le débiteur perd le bénéfice du terme si, entre autres, il est déclaré en faillite, s'il diminue les sûretés spéciales qu'il avait données par le contrat, ou s'il ne donne pas celles qu'il avait promises (Article 149)."
+    },
+    {
+        "id": 147,
+        "Question": "Quel est l'impact de la mort du débiteur sur les obligations dont le terme n'est pas échu?",
+        "Response": "Selon l'article 150, la mort du débiteur fait venir à échéance toutes ses obligations, même celles dont le terme n'est pas échu. Cela signifie que les créanciers peuvent demander l'exécution immédiate de ces obligations, même si le terme initial n'a pas encore été atteint."
+    },
+    {
+        "id": 148,
+        "Question": "Quels sont les éléments essentiels que doit contenir une obligation pour être valable lorsque l'une des parties se réserve le choix dans un délai déterminé ?",
+        "Response": "Selon l'article 151, l'obligation doit exprimer la partie à laquelle le choix a été réservé, sinon elle est nulle. ('L'obligation est nulle lorsqu'elle n'exprime pas la partie à laquelle le choix a été réservé.')"
+    },
+    {
+        "id": 149,
+        "Question": "Quels sont les effets du choix opéré par la partie sur l'obligation ?",
+        "Response": "Dès que le choix est fait, l'obligation est censée n'avoir eu pour objet, dès le principe, que la prestation choisie. (Article 152)"
+    },
+    {
+        "id": 150,
+        "Question": "Dans quels cas le choix d'une prestation périodique peut-il être modifié à une autre échéance?",
+        "Response": "Selon l'article 153, le choix fait à une échéance n'empêche pas l'ayant droit de faire un choix différent à une autre échéance, sauf si le contraire résulte du titre constitutif de l'obligation."
+    },
+    {
+        "id": 151,
+        "Question": "Quel est le délai dont dispose le créancier pour faire son choix avant que le choix ne soit transféré au débiteur?",
+        "Response": "D'après l'article 154, le créancier dispose d'un délai raisonnable imparti par le tribunal pour se décider, au-delà duquel le choix appartiendra au débiteur. (Article 154)"
+    },
+    {
+        "id": 152,
+        "Question": "Qui prend la décision en cas d'incapacité de la partie ayant la faculté de choisir ?",
+        "Response": "Selon l'article 155, si la partie qui avait la faculté de choisir tombe en état d'insolvabilité déclarée, le choix appartient à la masse des créanciers. Si les héritiers ou les créanciers ne peuvent s'accorder, l'autre partie pourra leur faire assigner un délai, passé lequel le choix appartiendra à cette partie."
+    },
+    {
+        "id": 153,
+        "Question": "Le débiteur peut-il proposer au créancier de recevoir une partie de l'une des prestations promises et une partie de l'autre ?",
+        "Response": "Non, le débiteur ne peut pas forcer le créancier à recevoir une partie de l'une et une partie de l'autre, car selon l'article 156, 'le débiteur se libère en accomplissant l'une des prestations promises ; mais il ne peut pas forcer le créancier à recevoir une partie de l'une et une partie de l'autre.'"
+    },
+    {
+        "id": 154,
+        "Question": "Quels sont les recours dont dispose le créancier lorsque l'un des modes d'exécution de l'obligation devient impossible ou illicite ?",
+        "Response": "Selon l'Article 157, le créancier peut choisir parmi les autres modes d'exécution ou demander la résolution du contrat si l'un des modes d'exécution devient impossible ou illicite. En effet, l'article précise que 'le créancier pourra faire son choix parmi les autres modes d'exécution, ou demander la résolution du contrat'."
+    },
+    {
+        "id": 155,
+        "Question": "Quel est le sort de l'obligation alternative si les deux prestations deviennent impossibles en même temps sans la faute du débiteur et avant qu'il soit en demeure ?",
+        "Response": "Selon l'article 158, l'obligation alternative est éteinte si les deux prestations qui en font l'objet deviennent impossibles en même temps, sans la faute du débiteur, et avant qu'il soit en demeure."
+    },
+    {
+        "id": 156,
+        "Question": "Quel est le sort de l'obligation lorsque les deux prestations deviennent impossibles en même temps par la faute du débiteur ?",
+        "Response": "Dans ce cas, le débiteur devra payer la valeur de l'une ou de l'autre prestation, au choix du créancier, car selon l'article 159, 'Si les deux prestations comprises dans l'obligation deviennent impossibles en même temps par la faute du débiteur ou après sa mise en demeure, il devra payer la valeur de l'une ou de l'autre, au choix du créancier.'"
+    },
+    {
+        "id": 157,
+        "Question": "Quels sont les droits du créancier lorsque l'une des prestations comprises dans l'obligation devient impossible par la faute du débiteur ?",
+        "Response": "Selon l'article 160, le créancier peut exiger la prestation qui est encore possible ou l'indemnité résultant de l'impossibilité d'exécution de l'autre, car 'le créancier pourra exiger la prestation qui est encore possible, ou l'indemnité résultant de l'impossibilité d'exécution de l'autre'."
+    },
+    {
+        "id": 158,
+        "Question": "Quel est le sort réservé au créancier si l'une des prestations comprises dans l'obligation devient impossible par sa faute ?",
+        "Response": "Selon l'Article 161, si l'une des prestations comprises dans l'obligation devient impossible par la faute du créancier, il devra être considéré comme ayant choisi cet objet, et ne pourra plus demander celui qui reste."
+    },
+    {
+        "id": 159,
+        "Question": "Quel est le montant de l'indemnisation due par le créancier au débiteur lorsque les deux prestations deviennent impossibles par sa faute ?",
+        "Response": "Le créancier devra indemniser le débiteur de la moitié de la valeur de chacune des prestations si elles deviennent impossibles en même temps, ou de la valeur de la prestation qui est devenue impossible la dernière (Art. 162)."
+    },
+    {
+        "id": 160,
+        "Question": "Quels sont les cas où la solidarité entre créanciers est présumée ?",
+        "Response": "La solidarité entre créanciers est présumée lorsque plusieurs personnes stipulent une seule prestation conjointement et par le même acte, sauf si le contraire est exprimé ou ne résulte de la nature de l'affaire, comme le précise l'article 163 : « Cependant, lorsque plusieurs personnes stipulent une seule prestation conjointement et par le même acte, elles sont censées avoir stipulé solidairement, si le contraire n'est exprimé ou ne résulte de la nature de l'affaire. »"
+    },
+    {
+        "id": 161,
+        "Question": "Quels sont les critères pour déterminer si une obligation est solidaire entre les créanciers?",
+        "Response": "Selon l'article 164, l'obligation est solidaire entre les créanciers lorsque chacun d'eux a le droit de toucher le total de la créance et le débiteur n'est tenu de payer qu'une seule fois à l'un d'eux."
+    },
+    {
+        "id": 162,
+        "Question": "Quel est l'effet du paiement fait à l'un des créanciers solidaires sur les autres créanciers?",
+        "Response": "Oui, le paiement fait à l'un des créanciers solidaires libère le débiteur jusqu'à concurrence de la part payée, vis-à-vis des autres créanciers. En effet, selon l'article 165, « Le débiteur qui paie au créancier solidaire la part de celui-ci est libéré, jusqu'à concurrence de cette part, vis-à-vis des autres »."
+    },
+    {
+        "id": 163,
+        "Question": "Quel est l'effet de la remise de la dette consentie par l'un des créanciers solidaires sur les autres créanciers?",
+        "Response": "La remise de la dette consentie par l'un des créanciers solidaires ne peut être opposée aux autres créanciers, et ne libère le débiteur que pour la part de ce créancier, comme le précise l'article 166 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 164,
+        "Question": "Quel est l'effet d'un serment déféré ou d'une chose jugée entre le débiteur et l'un des créanciers solidaires sur les autres créanciers?",
+        "Response": "Selon l'article 167, un serment déféré ou une chose jugée entre le débiteur et l'un des créanciers solidaires n'a aucun effet en faveur des autres créanciers ni contre eux, sauf si le contraire résulte des conventions des parties ou de la nature de l'affaire."
+    },
+    {
+        "id": 165,
+        "Question": "Quel est l'impact d'une prescription accomplie contre un créancier solidaire sur les autres créanciers solidaires ?",
+        "Response": "Selon l'article 168, la prescription accomplie contre un créancier solidaire ne peut être opposée aux autres. Cela signifie que les autres créanciers solidaires peuvent toujours exercer leurs droits, même si l'un d'eux a laissé passer le délai de prescription. (Article 168)"
+    },
+    {
+        "id": 166,
+        "Question": "Quel est l'effet de l'interruption de la prescription sur les créanciers solidaires ?",
+        "Response": "Selon l'article 169, les actes qui interrompent la prescription au profit de l'un des créanciers solidaires profitent aux autres. Cela signifie que si l'un des créanciers solidaires prend une mesure pour interrompre la prescription, cela profitera à tous les autres créanciers solidaires. (Article 169)"
+    },
+    {
+        "id": 167,
+        "Question": "Quels sont les effets d'une transaction entre un créancier et le débiteur sur les autres créanciers ?",
+        "Response": "Selon l'article 170, la transaction profite aux autres créanciers si elle contient la reconnaissance du droit ou de la créance, mais ne peut leur être opposée si elle contient la remise de la dette ou aggrave leur position, à moins qu'ils n'y aient accédé."
+    },
+    {
+        "id": 168,
+        "Question": "Dans quel cas le délai accordé au débiteur par l'un des créanciers solidaires peut-il être opposé aux autres créanciers solidaires ?",
+        "Response": "Selon l'article 171, le délai accordé au débiteur par l'un des créanciers solidaires ne peut être opposé aux autres créanciers solidaires, sauf si le contraire résulte de la nature de l'affaire ou des conventions des parties. (Article 171)"
+    },
+    {
+        "id": 169,
+        "Question": "Les créanciers solidaires ont-ils le droit de participer aux paiements faits par la caution ou par le débiteur délégué ?",
+        "Response": "Oui, les créanciers solidaires ont le droit de participer aux paiements faits par la caution ou par le débiteur délégué, « les autres créanciers ont le droit de participer aux paiements faits par la caution ou par le débiteur délégué » (Article 172)."
+    },
+    {
+        "id": 170,
+        "Question": "Quel est le degré de responsabilité d'un créancier solidaire qui ne peut représenter sa part à cause de sa propre faute ?",
+        "Response": "Selon l'article 173, le créancier solidaire est tenu envers les autres créanciers jusqu'à concurrence de leur part et portion. (Article 173, Parag. I)"
+    },
+    {
+        "id": 171,
+        "Question": "Quels sont les moyens de démontrer la solidarité entre les débiteurs ?",
+        "Response": "La solidarité entre les débiteurs doit résulter expressément du titre constitutif de l'obligation, de la loi, ou être la conséquence nécessaire de la nature de l'affaire. (Article 174)"
+    },
+    {
+        "id": 172,
+        "Question": "Quels sont les cas où la solidarité n'est pas de droit dans les obligations contractées entre commerçants pour affaires de commerce?",
+        "Response": "Selon l'article 175, la solidarité n'est pas de droit si le contraire est exprimé par le titre constitutif de l'obligation ou par la loi. (Article 175)"
+    },
+    {
+        "id": 173,
+        "Question": "Quels sont les effets de la solidarité entre les débiteurs sur les droits du créancier ?",
+        "Response": "La solidarité entre les débiteurs signifie que le créancier peut contraindre chacun des débiteurs à accomplir la totalité ou une partie de la dette, mais n'a droit à cet accomplissement qu'une seule fois, comme le précise l'article 176 : « le créancier peut contraindre chacun des débiteurs à l'accomplir en totalité ou en partie, mais n'a droit à cet accomplissement qu'une seule fois »."
+    },
+    {
+        "id": 174,
+        "Question": "L'incapacité de l'un des débiteurs solidaires peut-elle entraîner la nullité de l'obligation contractée par les autres débiteurs ?",
+        "Response": "Non, selon l'article 177, l'incapacité de l'un des débiteurs ne vicie point l'engagement contracté par les autres. L'obligation peut être solidaire même si l'un des débiteurs est obligé d'une manière différente des autres."
+    },
+    {
+        "id": 175,
+        "Question": "Quels types d'exceptions peuvent être opposés par un débiteur solidaire à une demande de paiement ?",
+        "Response": "Un débiteur solidaire peut opposer les exceptions qui lui sont personnelles et celles qui sont communes à tous les codébiteurs, mais il ne peut pas opposer les exceptions qui sont purement personnelles à un ou plusieurs de ses codébiteurs. (Article 178)"
+    },
+    {
+        "id": 176,
+        "Question": "Quel est l'effet du paiement ou de la compensation opérée entre l'un des débiteurs et le créancier sur les autres coobligés ?",
+        "Response": "Selon l'article 179, le paiement, la dation en paiement, la consignation de la chose due, la compensation opérée entre l'un des débiteurs et le créancier libèrent tous les autres coobligés. (Article 179)"
+    },
+    {
+        "id": 177,
+        "Question": "Quels sont les effets de la demeure d'un créancier sur les autres coobligés?",
+        "Response": "Selon l'article 180, la demeure du créancier à l'égard de l'un des coobligés produit ses effets en faveur des autres. Cela signifie que la demeure d'un créancier vis-à-vis d'un coobligé bénéficie automatiquement aux autres coobligés."
+    },
+    {
+        "id": 178,
+        "Question": "Quels sont les effets de la novation sur les coobligés qui n'ont pas consenti à la nouvelle obligation?",
+        "Response": "Selon l'article 181, 'La novation opérée entre le créancier et l'un des coobligés libère les autres, à moins que ceux-ci n'aient consenti à accéder à la nouvelle obligation.' Donc, si les autres coobligés n'ont pas consenti, ils sont libérés de l'obligation antérieure."
+    },
+    {
+        "id": 179,
+        "Question": "Quel est l'effet de la remise de la dette faite à l'un des débiteurs solidaires sur les autres codébiteurs ?",
+        "Response": "La remise de la dette faite à l'un des débiteurs solidaires profite à tous les autres, à moins que le créancier n'ait expressément déclaré ne vouloir faire remise qu'au débiteur et pour sa part. (Article 182)"
+    },
+    {
+        "id": 180,
+        "Question": "Quel est le sort de l'action du créancier contre les autres débiteurs lorsqu'il consent à la division de la dette en faveur de l'un d'eux?",
+        "Response": "Selon l'article 183, le créancier conserve son action contre les autres débiteurs pour le total de la dette, sauf clause contraire. « Le créancier qui consent à la division de la dette en faveur de l'un des débiteurs, conserve son action contre les autres pour le total de la dette, s'il n'y a clause contraire. »"
+    },
+    {
+        "id": 181,
+        "Question": "Dans quelle mesure une transaction entre le créancier et l'un des coobligés peut-elle affecter les autres coobligés ?",
+        "Response": "Selon l'article 184, la transaction faite entre le créancier et l'un des coobligés profite aux autres, mais ne peut les obliger ou aggraver leur condition s'ils ne consentent à y accéder. En d'autres termes, les autres coobligés ne peuvent pas être tenus responsables d'une transaction à laquelle ils n'ont pas consenti."
+    },
+    {
+        "id": 182,
+        "Question": "Quel est l'impact de la confusion de la personne du créancier et de l'un des codébiteurs sur l'obligation?",
+        "Response": "Selon l'article 185, la confusion qui s'opère dans la personne du créancier et de l'un des codébiteurs n'éteint l'obligation que pour la part de ce débiteur, ce qui signifie que l'obligation subsiste pour les autres codébiteurs. (Article 185)"
+    },
+    {
+        "id": 183,
+        "Question": "Les poursuites engagées contre un débiteur solidaire ont-elles un impact sur les autres débiteurs solidaires ?",
+        "Response": "Non, les poursuites exercées contre l'un des débiteurs solidaires ne s'étendent pas aux autres débiteurs, et n'empêchent pas le créancier d'en exercer de pareilles contre eux. (Article 186)"
+    },
+    {
+        "id": 184,
+        "Question": "Quels sont les effets de la faute ou de la demeure d'un débiteur solidaire sur les autres débiteurs?",
+        "Response": "La faute ou la demeure de l'un des débiteurs solidaires ne nuit pas aux autres, comme le précise l'article 187. En effet, selon cet article, 'La faute ou la demeure de l'un des débiteurs solidaires ne nuit pas aux autres'."
+    },
+    {
+        "id": 185,
+        "Question": "Quels sont les principes qui régissent les relations entre codébiteurs solidaires en droit tunisien ?",
+        "Response": "Selon l'article 188, les rapports entre codébiteurs solidaires sont régis par les règles du mandat et du cautionnement. Cela signifie que les codébiteurs solidaires sont liés par un rapport de confiance et de solidarité, qui les oblige à répondre ensemble de leur dette."
+    },
+    {
+        "id": 186,
+        "Question": "Quels sont les droits du codébiteur qui a payé ou compensé en entier une dette solidaire envers les autres débiteurs ?",
+        "Response": "Selon l'article 189, le codébiteur qui a payé ou compensé en entier la dette solidaire ne peut répéter contre les autres que les parts et portions de chacun d'eux. Si l'un d'eux se trouve insolvable ou absent de Tunisie, sa part se répartit par contribution entre tous les autres débiteurs présents et solvables."
+    },
+    {
+        "id": 187,
+        "Question": "Quel est le statut des coobligés solidaires par rapport à l'un d'entre eux qui est tenu de la totalité de la dette ?",
+        "Response": "Selon l'article 190, les coobligés solidaires sont considérés, par rapport à l'un d'entre eux qui est tenu de la totalité de la dette, comme ses cautions. (Article 190 : « ...ces derniers ne sont considérés, par rapport à lui, que comme ses cautions. »)"
+    },
+    {
+        "id": 188,
+        "Question": "Quels sont les cas où une obligation est considérée comme indivisible selon le Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 191, une obligation est indivisible soit par la nature de la prestation qui en fait l'objet, lorsqu'elle consiste en une chose ou un fait qui n'est pas susceptible de division, soit en vertu du titre qui constitue l'obligation ou de la loi lorsqu'il résulte de ce titre ou de la loi que l'exécution ne peut en être partielle. (Article 191)"
+    },
+    {
+        "id": 189,
+        "Question": "Quel est le degré de responsabilité de chaque co-obligé en cas d'obligation indivisible ?",
+        "Response": "Chacune des personnes qui ont contracté une obligation indivisible est tenue par le total de la dette, selon l'article 192 du Code des obligations et des contrats tunisiens : « Lorsque plusieurs personnes doivent une obligation indivisible, chacune d'elle est tenue par le total de la dette. »"
+    },
+    {
+        "id": 190,
+        "Question": "Quels sont les droits des créanciers conjoints lorsque l'obligation est indivisible et qu'il n'y a pas de solidarité entre eux?",
+        "Response": "Selon l'article 193, chaque créancier conjoint peut exiger, pour le compte commun, la consignation de la chose due, ou bien sa remise à un séquestre désigné par le tribunal lorsqu'elle n'est pas susceptible de consignation. Cela signifie que les créanciers conjoints ont des droits spécifiques pour protéger leur intérêt commun."
+    },
+    {
+        "id": 191,
+        "Question": "Quels sont les droits de l'héritier ou du débiteur conjoint assigné pour la totalité de l'obligation dans le cas où la dette ne peut être acquittée que par lui seul ?",
+        "Response": "Selon l'article 194, l'héritier ou le débiteur conjoint assigné pour la totalité de l'obligation peut être condamné seul, sauf son recours contre ses cohéritiers ou coobligés pour leur part, d'après l'article 189 ci-dessus."
+    },
+    {
+        "id": 192,
+        "Question": "Quel est l'effet de l'interruption de la prescription sur les co-débiteurs d'une obligation indivisible?",
+        "Response": "L'interruption de la prescription opérée contre l'un des débiteurs produit ses effets contre les autres (Article 195)."
+    },
+    {
+        "id": 193,
+        "Question": "Quels sont les cas où la divisibilité d'une obligation est prise en compte ?",
+        "Response": "Selon l'article 196, la divisibilité d'une obligation est prise en compte uniquement lorsqu'il y a plusieurs coobligés qui ne peuvent demander une dette divisible et ne sont tenus de la payer que pour leur part, ainsi que pour les héritiers qui ne peuvent demander et ne sont tenus de payer que leur part de la dette héréditaire."
+    },
+    {
+        "id": 194,
+        "Question": "Dans quels cas la divisibilité entre les codébiteurs d'une dette divisible n'a pas lieu ?",
+        "Response": "La divisibilité entre les codébiteurs d'une dette divisible n'a pas lieu lorsque la dette a pour objet la délivrance d'une chose déterminée par son individualité, qui se trouve entre la main de l'un des débiteurs, ou lorsque l'un des débiteurs est chargé seul, par le titre constitutif, ou par un titre postérieur, de l'exécution de l'obligation. (Article 197)"
+    },
+    {
+        "id": 195,
+        "Question": "Quel est l'impact de l'interruption de la prescription sur les coobligés?",
+        "Response": "Selon l'article 198, l'interruption de la prescription opérée contre le débiteur qui peut être poursuivi pour la totalité de la dette, produit ses effets contre les autres coobligés. Cela signifie que l'interruption de la prescription aura des conséquences sur les coobligés, les rendant également responsables."
+    },
+    {
+        "id": 196,
+        "Question": "Quels sont les moyens par lesquels le transport des droits et créances du créancier primitif peut avoir lieu ?",
+        "Response": "Selon l'article 199, le transport des droits et créances du créancier primitif peut avoir lieu soit en vertu de la loi, soit en vertu d'une convention entre les parties. (Article 199)"
+    },
+    {
+        "id": 197,
+        "Question": "Quels sont les droits que peut avoir pour objet le transport selon l'article 200 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 200, le transport peut avoir pour objet des droits ou des créances dont le droit n'est pas échu, mais il ne peut pas avoir pour objet des droits éventuels. (Article 200)"
+    },
+    {
+        "id": 198,
+        "Question": "Quels sont les cas où la cession d'une créance ou d'un droit est considérée comme nulle en vertu du Code des obligations et des contrats tunisiens ?",
+        "Response": "La cession est nulle dans trois cas : lorsque la créance ou le droit ne peut être cédé en vertu de son titre constitutif ou de la loi (article 201, 1), lorsque la cession a pour objet des droits qui ont un caractère purement personnel (article 201, 2), et lorsque la créance ne peut former objet de saisie ou d'opposition (article 201, 3)."
+    },
+    {
+        "id": 199,
+        "Question": "Quels sont les cas où le transfert d'un droit est considéré comme nul?",
+        "Response": "Selon l'article 202, le transfert d'un droit est nul si le droit est litigieux, c'est-à-dire si 'il y a litige sur le fond même du droit ou de la créance au moment de la vente ou cession' ou si 'il existe des circonstances de nature à faire prévoir des contestations judiciaires sérieuses sur le fond même du droit'. Article 202."
+    },
+    {
+        "id": 200,
+        "Question": "Quels sont les critères qui font considérer une cession comme nulle en vertu de l'article 203 du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 203, une cession est considérée comme nulle si elle a pour seul but de soustraire le débiteur à ses juges naturels et de l'attirer devant une juridiction qui n'est pas la sienne, d'après la nationalité de la partie en cause. En d'autres termes, la cession est nulle si elle vise à contourner la compétence des juges naturels. (Article 203)"
+    },
+    {
+        "id": 201,
+        "Question": "Quels sont les effets de la cession contractuelle d'une créance ou d'un droit sur la situation du cédant et du cessionnaire ?",
+        "Response": "Selon l'article 204, la cession contractuelle d'une créance, ou d'un droit ou d'une action, est parfaite par le consentement des parties, et le cessionnaire est substitué de droit au cédant, à partir de ce moment. Cela signifie que le cessionnaire prend la place du cédant et acquiert tous les droits et obligations liés à la créance ou au droit cédé."
+    },
+    {
+        "id": 202,
+        "Question": "Quel est le moyen de saisine du cessionnaire à l'égard du débiteur et des tiers?",
+        "Response": "Selon l'article 205, le cessionnaire n'est saisi à l'égard du débiteur et des tiers que par la signification du transport faite au débiteur, ou par l'acceptation du transport faite par ce dernier dans un acte ayant date certaine."
+    },
+    {
+        "id": 203,
+        "Question": "Quels sont les éléments à prendre en compte pour que la cession de baux ou loyers d'immeubles soit opposable aux tiers ?",
+        "Response": "Selon l'article 206, la cession des baux ou loyers d'immeubles doit être constatée par écrit ayant date certaine, lorsqu'elle est faite pour une période excédant une année, pour être opposable aux tiers."
+    },
+    {
+        "id": 204,
+        "Question": "Quel est le critère déterminant pour établir la préférence entre deux cessionnaires de la même créance?",
+        "Response": "Selon l'article 207, c'est le cessionnaire qui a notifié en premier la cession au débiteur cédé qui doit être préféré, même si sa cession est postérieure en date. Comme l'article le précise, « celui qui a le premier notifié la cession au débiteur cédé doit être préféré, encore que sa cession soit postérieure en date »."
+    },
+    {
+        "id": 205,
+        "Question": "Quel est le sort du débiteur qui a payé le cédant avant la signification du transport de la créance au cessionnaire?",
+        "Response": "Selon l'article 208, le débiteur est valablement libéré s'il a payé le cédant ou éteint la dette d'accord avec ce dernier, à moins qu'il n'y ait dol ou faute lourde de sa part. 'il serait valablement libéré, s'il n'y a dol ou faute lourde de sa part.' (Article 208)"
+    },
+    {
+        "id": 206,
+        "Question": "Qui supporte les frais de l'établissement d'un titre authentique établissant la cession en vertu de l'article 209?",
+        "Response": "Selon l'article 209, les frais de ce titre seront à la charge du cessionnaire. « les frais de ce titre seront à la charge du cessionnaire »."
+    },
+    {
+        "id": 207,
+        "Question": "Quels sont les éléments qui sont compris dans la cession d'une créance selon l'article 210 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 210, la cession d'une créance comprend les accessoires qui font partie intégrante de la créance, tels que les privilèges, à l'exception de ceux qui sont personnels au cédant, ainsi que les actions en nullité ou en rescision qui appartenaient au cédant. (Article 210)"
+    },
+    {
+        "id": 208,
+        "Question": "Quel est le régime de responsabilité applicable en cas de cession d'un gage, selon l'article 211 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 211, en cas d'inexécution des obligations liées au gage, le cédant et le cessionnaire répondent solidairement envers le débiteur, sauf si la cession s'opère en vertu de la loi ou d'un jugement, auquel cas le cessionnaire répond seul du gage envers le débiteur. (Article 211)"
+    },
+    {
+        "id": 209,
+        "Question": "Quels sont les effets de la vente ou cession d'une créance ou d'un droit sur les charges ou obligations qui les grevent?",
+        "Response": "Selon l'article 212, la vente ou cession d'une créance ou d'un droit comprend les charges ou obligations dont la créance ou le droit sont grevés, s'il n'y a stipulation contraire. Cela signifie que les charges ou obligations sont transmises avec la créance ou le droit, à moins que les parties n'aient expressément décidé autrement."
+    },
+    {
+        "id": 210,
+        "Question": "Quelle est la garantie apportée par le cédant d'une créance ou d'un droit incorporel lors d'une cession à titre onéreux?",
+        "Response": "Selon l'article 213, le cédant doit garantir sa qualité de créancier ou d'ayant droit, l'existence de la créance ou du droit au moment de la cession, son droit d'en disposer, ainsi que l'existence des accessoires tels que les privilèges et les autres droits qui étaient attachés à la créance ou au droit cédé, à moins qu'ils n'aient été expressément exceptés. (Art. 213)"
+    },
+    {
+        "id": 211,
+        "Question": "Quels sont les cas où le cédant est tenu de garantir la solvabilité du débiteur ?",
+        "Response": "Le cédant est tenu de garantir la solvabilité du débiteur uniquement lorsque le débiteur n'était déjà plus solvable au moment de la cession, ce qui comprend le prix de la cession et les frais de poursuites, sans préjudice de plus amples dommages en cas de dol du cédant. (Article 214)"
+    },
+    {
+        "id": 212,
+        "Question": "Quels sont les cas dans lesquels le créancier cesse d'être tenu de garantir la solvabilité du débiteur ?",
+        "Response": "Selon l'article 215, le créancier cesse d'être tenu de garantir la solvabilité du débiteur si le défaut de paiement provient du fait ou de la négligence du cessionnaire ou si le cessionnaire a accordé au débiteur une prorogation de terme après l'échéance de la dette. Article 215."
+    },
+    {
+        "id": 213,
+        "Question": "Dans quel cas le cessionnaire peut-il exercer un droit de priorité sur le cédant en cas de cession partielle d'une créance ?",
+        "Response": "Le cessionnaire peut exercer un droit de priorité sur le cédant si 'il l'a stipulé expressément' ou 'lorsque le cédant a garanti la solvabilité du débiteur cédé, ou s'est engagé à payer à défaut de ce dernier' (Article 216)."
+    },
+    {
+        "id": 214,
+        "Question": "Quels sont les moyens de défense que le débiteur peut opposer au cessionnaire en cas de cession de créance ?",
+        "Response": "Le débiteur peut opposer au cessionnaire toutes les dispositions qu'il aurait pu opposer au cédant, si elles étaient déjà fondées au moment de la cession de la signification, mais il ne peut pas opposer l'exception de simulation, ni les contre-lettres et traités secrets échangés entre lui et le cédant, lorsque ces conventions ne résultent pas du titre constitutif de l'obligation, et que le cessionnaire n'en a pas obtenu connaissance. (Article 217)"
+    },
+    {
+        "id": 215,
+        "Question": "Quels sont les types de titres qui échappent aux règles générales de transfert des droits?",
+        "Response": "Selon l'article 218, les lettres de change, les titres à l'ordre et au porteur sont soumis à des dispositions spéciales, ce qui signifie que leur transfert est régi par des règles différentes de celles applicables aux autres droits. (Article 218)"
+    },
+    {
+        "id": 216,
+        "Question": "Quels sont les éléments essentiels à vérifier avant de procéder à la cession d'une hérédité?",
+        "Response": "Selon l'article 219, les deux parties doivent connaître la valeur de l'hérédité pour que la cession soit valable. Cette condition est essentielle pour éviter tout litige ultérieur."
+    },
+    {
+        "id": 217,
+        "Question": "Quels sont les effets de la cession d'un fonds de commerce sur les obligations et les créances du cédant ?",
+        "Response": "Le cessionnaire d'un fonds de commerce est tenu de plein droit de toutes les obligations de son cédant, et les créances faisant partie du fonds cédé profitent également de plein droit à l'acquéreur (Art. 220)."
+    },
+    {
+        "id": 218,
+        "Question": "Dans quelles circonstances le cessionnaire répond-il des obligations antérieures à la cession du fonds de commerce?",
+        "Response": "Selon l'article 221, le cessionnaire répond des obligations antérieures à la cession si 'il a notifié, dans les formes usitées dans le commerce, qu'il assumait les obligations antérieures' (alinéa 1) ou si 'le fonds de commerce fait partie d'un patrimoine ou d'une hérédité, et a été transmis avec eux au cessionnaire, aux termes de l'article 219' (alinéa 2)."
+    },
+    {
+        "id": 219,
+        "Question": "Quel est le statut des créanciers dans le cas d'une cession de fonds de commerce, d'hérédité ou de patrimoine ?",
+        "Response": "Les créanciers du fonds de commerce, de l'hérédité ou du patrimoine cédé peuvent exercer leurs actions contre le précédent débiteur et contre le cessionnaire conjointement, à moins qu'ils n'aient consenti formellement à la cession (Article 222)."
+    },
+    {
+        "id": 220,
+        "Question": "Quels sont les modes de subrogation aux droits du créancier prévus par le Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 223, la subrogation aux droits du créancier peut avoir lieu soit en vertu d'une convention, soit en vertu de la loi. (Article 223)"
+    },
+    {
+        "id": 221,
+        "Question": "Quels sont les éléments nécessaires pour que la subrogation conventionnelle soit valable?",
+        "Response": "Selon l'article 224, la subrogation conventionnelle nécessite que le créancier reçoive le paiement d'un tiers et qu'il subroge expressément ce tiers à ses droits, actions, privilèges ou hypothèques contre le débiteur, et cela doit être fait en même temps que le paiement. « cette subrogation doit être expresse et faite en même temps que le paiement » (Article 224)."
+    },
+    {
+        "id": 222,
+        "Question": "Quels sont les éléments nécessaires pour que la subrogation conventionnelle soit valable en vertu de l'article 225 du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 225, pour que la subrogation conventionnelle soit valable, il faut que l'acte d'emprunt et la quittance soient constatés par acte ayant date certaine, que l'acte d'emprunt et la quittance contiennent des déclarations spécifiques, et que le débiteur ait subrogé expressément le nouveau créancier dans les garanties affectées à l'ancienne créance. (Article 225, alinéas 1, 2 et 3)."
+    },
+    {
+        "id": 223,
+        "Question": "Qui bénéficie de la subrogation en cas de paiement d'une dette par un tiers ?",
+        "Response": "Selon l'article 226, la subrogation a lieu au profit de celui qui a payé une dette dont il était tenu avec le débiteur, ou pour lui, comme débiteur solidaire, caution, cofidéjusseur, commissionnaire. (Article 226, 3)"
+    },
+    {
+        "id": 224,
+        "Question": "Quels sont les droits du créancier payé partiellement et du tiers qui l'a payé contre le débiteur ?",
+        "Response": "Selon l'article 227, le créancier payé partiellement et le tiers qui l'a payé concourent ensemble dans l'exercice de leurs droits contre le débiteur, à proportion de ce qui est dû à chacun."
+    },
+    {
+        "id": 225,
+        "Question": "Quels sont les principes qui régissent les effets de la subrogation en droit tunisien ?",
+        "Response": "Selon l'article 228, les effets de la subrogation sont régis par les principes établis aux articles 200-203-204-205-206-213. Cela signifie que pour comprendre les effets de la subrogation, il est nécessaire de se référer à ces articles."
+    },
+    {
+        "id": 226,
+        "Question": "Qu'est-ce que la délégation de créance et dans quels cas peut-elle être considérée comme valable ?",
+        "Response": "Selon l'article 229, la délégation est l'acte par lequel un créancier transmet ses droits sur le débiteur à un autre créancier en paiement de ce qu'il doit lui-même à ce dernier. De plus, il y a aussi délégation lorsque quelqu'un charge un tiers de payer pour lui, même si ce tiers ne est pas débiteur de celui qui lui donne mandat de payer. (Article 229)"
+    },
+    {
+        "id": 227,
+        "Question": "Qui peut déléguer une obligation en vertu du Code des obligations et des contrats tunisiens ?",
+        "Response": "Seules les personnes ayant la capacité d'aliéner peuvent déléguer une obligation, car la délégation ne se présume pas et doit être expresse. (Article 230)"
+    },
+    {
+        "id": 228,
+        "Question": "Quel est le rôle de l'assentiment du débiteur délégué dans la délégation ?",
+        "Response": "Selon l'article 231, le débiteur délégué doit donner son assentiment en cas d'inimitié entre le délégataire et le débiteur délégué, et il demeure libre de le refuser. C'est ce qui garantit la sécurité et la confiance dans les relations contractuelles. (Art. 231)"
+    },
+    {
+        "id": 229,
+        "Question": "Quels sont les critères de validité d'une délégation de dette selon le Code des obligations et des contrats tunisiens?",
+        "Response": "La délégation de dette est valable si la dette déléguée est juridiquement valable et si la dette à la charge du créancier déléguant est également valable, comme le précise l'article 232 : 'La délégation n'est valable : 1) que si la dette déléguée est juridiquement valable, 2) si la dette à la charge du créancier déléguant est également valable.'"
+    },
+    {
+        "id": 230,
+        "Question": "Est-il obligatoire que les dettes soient égales et aient une cause analogue pour que la délégation soit valable ?",
+        "Response": "Non, il n'est pas nécessaire que les dettes soient égales quant à la quotité, ni qu'elles aient une cause analogue pour que la délégation soit valable, comme le précise l'article 233 du Code des obligations et des contrats tunisiens : « Il n'est pas nécessaire pour la validité de la délégation que les deux dettes soient égales quant à la quotité, ni qu'elles aient une cause analogue. »"
+    },
+    {
+        "id": 231,
+        "Question": "Quels sont les moyens et exceptions que le débiteur délégué peut opposer au nouveau créancier?",
+        "Response": "Selon l'article 234, le débiteur délégué peut opposer au nouveau créancier 'tous les moyens et exceptions qu'il aurait pu opposer au créancier déléguant, même celles qui sont personnelles à ce dernier.' (Article 234)"
+    },
+    {
+        "id": 232,
+        "Question": "Quels sont les cas où la délégation ne libère pas le déléguant ?",
+        "Response": "Selon l'article 235, la délégation valable libère le déléguant, sauf stipulation contraire et les cas énumérés en l'article suivant. Il est donc important de vérifier si une stipulation contraire a été insérée dans le contrat ou si l'un des cas prévus à l'article suivant est applicable."
+    },
+    {
+        "id": 233,
+        "Question": "Quels sont les cas où le délégataire peut exercer un recours contre le déléguant pour le montant de sa créance et des accessoires?",
+        "Response": "Selon l'article 236, le délégataire peut exercer un recours contre le déléguant pour le montant de sa créance et des accessoires dans les cas où l'obligation déléguée est déclarée inexistante ou est résolue, dans le cas prévu aux articles 365 et 366, ou lorsque le débiteur délégué démontre qu'il s'est déjà libéré avant d'avoir eu connaissance de la délégation. (Article 236)"
+    },
+    {
+        "id": 234,
+        "Question": "Quels sont les règles qui s'appliquent à la délégation en droit tunisien?",
+        "Response": "Selon l'article 237, les règles établies aux articles 203, 207, 208, 210, 211, 212 et 214 s'appliquent à la délégation. Il est donc important de consulter ces articles pour comprendre les règles spécifiques qui régissent la délégation."
+    },
+    {
+        "id": 235,
+        "Question": "Quel est l'ordre de priorité entre deux délégations faites à deux personnes sur le même débiteur, lorsque les titres ont des dates différentes ?",
+        "Response": "Lorsque la délégation est faite à deux personnes sur le même débiteur, celui dont le titre a une date antérieure précède l'autre, selon l'article 238 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 236,
+        "Question": "Quels sont les droits du délégué qui a payé au nom du déléguant en cas de recours ?",
+        "Response": "Le délégué qui a payé au nom du déléguant a le droit de recours contre le déléguant à concurrence de la somme qu'il a payé, comme le précise l'article 239 du Code des obligations et des contrats tunisiens."
+    },
+    {
+        "id": 237,
+        "Question": "Quels sont les effets des obligations sur les tiers ?",
+        "Response": "Selon l'article 240, les obligations n'engagent que ceux qui ont été parties à l'acte et ne nuisent point aux tiers, sauf dans les cas exprimés par la loi. Les tiers ne peuvent donc pas être affectés par une obligation à laquelle ils n'ont pas participé, à moins que la loi ne le prévoie explicitement."
+    },
+    {
+        "id": 238,
+        "Question": "Les héritiers sont-ils tenus de payer les dettes héréditaires si ils refusent d'accepter la succession?",
+        "Response": "Non, les héritiers ne sont pas tenus de payer les dettes héréditaires si ils refusent d'accepter la succession, car selon l'article 241, « Lorsque les héritiers refusent d'accepter la succession, ils ne peuvent y être contraints et ils ne sont nullement tenus des dettes héréditaires »."
+    },
+    {
+        "id": 239,
+        "Question": "Quels sont les moyens de révoquer les obligations contractuelles valablement formées ?",
+        "Response": "Selon l'article 242, les obligations contractuelles valablement formées ne peuvent être révoquées que de leur consentement mutuel ou dans les cas prévus par la loi."
+    },
+    {
+        "id": 240,
+        "Question": "Quels sont les éléments qui doivent être pris en compte lors de l'exécution d'un engagement?",
+        "Response": "L'exécution d'un engagement doit prendre en compte non seulement ce qui est expressément stipulé, mais également 'toutes les suites que la loi, l'usage ou l'équité donnent à l'obligation d'après sa nature' (Article 243)."
+    },
+    {
+        "id": 241,
+        "Question": "Est-il possible de se dégager de sa responsabilité en cas de faute lourde ou de dol en signant un contrat ?",
+        "Response": "Non, il n'est pas possible de se dégager de sa responsabilité en cas de faute lourde ou de dol en signant un contrat, car 'On ne peut stipuler d'avance qu'on ne sera pas tenu de sa faute lourde ou de son dol.' (Article 244)"
+    },
+    {
+        "id": 242,
+        "Question": "Dans quelle mesure le débiteur est-il responsable des actes de son représentant ou des personnes qu'il emploie pour exécuter son obligation ?",
+        "Response": "Selon l'article 245, le débiteur répond du fait et de la faute de son représentant et des personnes dont il se sert pour exécuter son obligation, dans les mêmes conditions où il devrait répondre de sa propre faute. (Article 245)"
+    },
+    {
+        "id": 243,
+        "Question": "Quel est le préalable pour exercer une action naissant d'une obligation?",
+        "Response": "Selon l'article 246, il est impératif que le demandeur justifie avoir accompli ou offert d'accomplir tout ce qu'il devait de son côté d'après la convention ou d'après la loi et l'usage. Sans cela, il ne pourra pas exercer l'action naissant d'une obligation."
+    },
+    {
+        "id": 244,
+        "Question": " Dans un contrat bilatéral, est-ce que l'une des parties peut refuser d'accomplir son obligation si l'autre partie n'a pas encore accompli la sienne ?",
+        "Response": "Oui, l'une des parties peut refuser d'accomplir son obligation jusqu'à l'accomplissement de l'obligation corrélative de l'autre partie, sauf si la convention ou l'usage en dispose autrement. (Article 247)"
+    },
+    {
+        "id": 245,
+        "Question": "Quels sont les cas où le débiteur est tenu d'exécuter personnellement l'obligation ?",
+        "Response": "Selon l'article 248, le débiteur doit exécuter l'obligation personnellement lorsqu'il est expressément stipulé que l'obligation sera accomplie par lui personnellement (A) ou lorsque cette réserve résulte tacitement de la nature de l'obligation ou des circonstances (B). (Article 248)"
+    },
+    {
+        "id": 246,
+        "Question": "Pouvez-vous accomplir une obligation au nom d'un débiteur sans son consentement?",
+        "Response": "Selon l'article 249, un tiers peut accomplir une obligation au nom du débiteur même contre le gré du créancier, mais pas contre le gré du débiteur et du créancier à la fois. En effet, l'article précise que « L'obligation ne peut être accomplie contre le gré du débiteur et du créancier à la fois »."
+    },
+    {
+        "id": 247,
+        "Question": "Qui est habilité à recevoir l'exécution d'une obligation en vertu de l'Article 250 ?",
+        "Response": "Seul le créancier, son représentant dûment autorisé ou la personne indiquée par le créancier comme autorisée à recevoir sont habilités à recevoir l'exécution d'une obligation, comme le précise l'Article 250 : 'L'exécution doit être faite dans les mains du créancier, de son représentant dûment autorisé ou de la personne indiquée par le créancier comme autorisée à recevoir'."
+    },
+    {
+        "id": 248,
+        "Question": "Quels sont les effets de la présentation d'une quittance ou décharge du créancier sur la responsabilité du débiteur ?",
+        "Response": "La présentation d'une quittance ou décharge du créancier entraîne une présomption d'autorisation du débiteur à recevoir l'exécution de l'obligation, à moins que le débiteur ne sût ou ne dût savoir que cette autorisation n'existait pas, comme le précise l'article 251 : « Celui qui présente une quittance ou décharge du créancier, ou un acte l'autorisant à recevoir ce qui est dû à celui-ci, est présumé autorisé à recevoir l'exécution de l'obligation, à moins qu'en fait, le débiteur ne sût ou ne dût savoir que cette autorisation n'existait pas. »"
+    },
+    {
+        "id": 249,
+        "Question": "Quel est le statut de l'exécution d'une créance faite de bonne foi entre les mains d'un héritier apparent qui est évincé par la suite?",
+        "Response": "Selon l'article 252, l'exécution faite de bonne foi entre les mains de l'héritier apparent est valable, même si celui-ci est évincé par la suite. En effet, l'article précise que 'Est valable l'exécution faite de bonne foi entre les mains de celui qui est en possession de la créance, tel que l'héritier apparent, encore qu'il en soit évincé par la suite.' (Article 252)."
+    },
+    {
+        "id": 250,
+        "Question": "Quel est le sort réservé à une obligation exécutée par un débiteur incapable ou versée à un créancier incapable ?",
+        "Response": "Selon l'article 253, si le paiement ou l'exécution ne nuit pas à l'incapable qui l'a fait, l'obligation est éteinte et ne peut être répétée contre le créancier qui l'a reçue. De plus, si le débiteur prouve que l'incapable en a profité, le paiement est valable (alinéa 1 et 2 de l'article 253)."
+    },
+    {
+        "id": 251,
+        "Question": "Le débiteur peut-il modifier unilatéralement la qualité ou la quantité de la prestation due au créancier ?",
+        "Response": "Non, selon l'article 254, le débiteur ne peut contraindre le créancier à recevoir une autre prestation que celle qui lui est due, ni d'une manière différente de celle déterminée par le titre constitutif de l'obligation ou à défaut par l'usage."
+    },
+    {
+        "id": 252,
+        "Question": "Le créancier est-il obligé d'accepter des prestations partielles d'une obligation divisible si le débiteur unique ne peut pas exécuter l'obligation en totalité?",
+        "Response": "Non, selon l'article 255, le créancier ne peut être tenu de recevoir l'exécution de l'obligation par prestations partielles, même lorsqu'elle est divisible, sauf s'il en est autrement convenu ou s'il s'agit de lettre de change."
+    },
+    {
+        "id": 253,
+        "Question": "Quel est le degré de qualité que le débiteur doit respecter lors de la remise d'une chose déterminée par son espèce?",
+        "Response": "Le débiteur n'est pas tenu de fournir la chose de la meilleure espèce, mais ne peut pas non plus la fournir de la plus mauvaise espèce, comme le précise l'article 256 : « il ne pourra l'offrir de la plus mauvaise ». (Article 256)"
+    },
+    {
+        "id": 254,
+        "Question": "Quels sont les cas où le débiteur d'une chose déterminée n'est pas libéré par la chose en l'état où elle se trouve lors du contrat ?",
+        "Response": "Selon l'article 257, le débiteur n'est pas libéré lorsque les détériorations proviennent d'un fait ou d'une faute qui lui est imputable d'après les règles établies pour les délits et quasi-délits, ou lorsqu'il était en demeure au moment où ces détériorations sont survenues. (Article 257)"
+    },
+    {
+        "id": 255,
+        "Question": "Quel est le contenu de l'obligation que le débiteur doit respecter lorsqu'elle concerne des choses fongibles ?",
+        "Response": "Le débiteur doit respecter les mêmes quantité, qualité et espèce portées dans l'obligation, quelle que soit l'augmentation ou la diminution de la valeur, selon l'article 258. « Lorsque l'objet de l'obligation consiste en choses fongibles, le débiteur ne doit que les mêmes quantité, qualité et espèce portées dans l'obligation, quelle que soit l'augmentation ou la diminution de la valeur. »"
+    },
+    {
+        "id": 256,
+        "Question": "Quel est le mode de paiement applicable lorsqu'une dette est exprimée en monnaie étrangère en Tunisie ?",
+        "Response": "Selon l'article 259, le paiement pourra être fait en espèces ayant cours légal dans l'Etat tunisien, à moins qu'il ne soit expressément stipulé qu'il doit être effectué en espèces étrangères."
+    },
+    {
+        "id": 257,
+        "Question": "Quel est le montant que doit payer le débiteur si l'espèce monétaire initialement convenue devient introuvable?",
+        "Response": "Le débiteur doit payer l'équivalent de la valeur intrinsèque calculée au moment du contrat, selon l'article 260 qui précise que 'le débiteur devra l'équivalent de la valeur intrinsèque calculée au moment du contrat'."
+    },
+    {
+        "id": 258,
+        "Question": "Quelle est la monnaie que le débiteur doit payer en cas de doute lorsque le nom des espèces portées dans l'obligation s'applique à plusieurs monnaies ayant également cours mais de valeurs différentes?",
+        "Response": "Selon l'article 261, en cas de doute, le débiteur se libère en payant la monnaie de valeur inférieure. « Lorsque le nom des espèces portées dans l'obligation s'applique à plusieurs monnaies ayant également cours, mais de valeurs différentes, le débiteur se libère, en cas de doute, en payant la monnaie de valeur inférieure. »"
+    },
+    {
+        "id": 259,
+        "Question": "Quel est le lieu d'exécution d'une obligation lorsque le contrat ne précise pas de lieu d'exécution ?",
+        "Response": "Selon l'article 262, 'A défaut de convention, l'exécution est due au lieu du contrat, lorsqu'il s'agit de choses dont le transport est onéreux ou difficile.' Cela signifie que si le contrat ne précise pas de lieu d'exécution, l'obligation doit être exécutée au lieu où le contrat a été conclu, sauf si l'objet de l'obligation peut être transporté sans difficulté."
+    },
+    {
+        "id": 260,
+        "Question": "Quel est le délai pour l'exécution d'une obligation en vertu du Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 263, les règles relatives au temps dans lequel l'exécution doit être faite sont énoncées aux articles 136 et suivants. Il est donc important de consulter ces articles pour déterminer le délai d'exécution d'une obligation."
+    },
+    {
+        "id": 261,
+        "Question": "Qui supporte les frais de l'exécution d'un contrat en l'absence de stipulation ou d'usage contraire?",
+        "Response": "Selon l'article 264, les frais de l'exécution sont à la charge du débiteur, sauf stipulation ou usage contraire. (« Les frais de l'exécution sont à la charge du débiteur, ceux de la réception à la charge du créancier, s'il n'y a stipulation ou usage contraire, et sauf les cas où il en est autrement disposé par la loi. »)"
+    },
+    {
+        "id": 262,
+        "Question": "Quels sont les droits du débiteur après avoir exécuté son obligation ?",
+        "Response": "Le débiteur a le droit de demander la restitution du titre établissant sa dette, dûment acquitté, et si le créancier ne peut pas faire cette restitution, le débiteur peut exiger, à ses frais, une quittance notariée établissant sa libération. (Article 265)"
+    },
+    {
+        "id": 263,
+        "Question": "Quel est le droit du débiteur qui acquitte partiellement l'obligation en vertu de l'article 266 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 266, le débiteur qui acquitte partiellement l'obligation a le droit de se faire délivrer un reçu et d'exiger, en outre, la mention du paiement partiel sur le titre. Cela signifie que le débiteur peut obtenir une reconnaissance de son paiement partiel et que cela doit être mentionné sur le titre de l'obligation."
+    },
+    {
+        "id": 264,
+        "Question": "Quel est l'effet d'une quittance délivrée sans réserve pour un terme d'une obligation périodique sur les termes échus antérieurement ?",
+        "Response": "Selon l'article 267, la quittance délivrée sans réserve pour l'un des termes fait présumer le paiement des termes échus antérieurement à la date de la quittance."
+    },
+    {
+        "id": 265,
+        "Question": "Qu'est-ce qui caractérise l'état de débiteur en demeure selon le Code des obligations et des contrats tunisiens?",
+        "Response": "Selon l'article 268, un débiteur est considéré comme étant en demeure lorsqu'il est en retard d'exécuter son obligation, en tout ou en partie, sans cause valable. (Article 268)"
+    },
+    {
+        "id": 266,
+        "Question": "Quels sont les moyens de constituer un débiteur en demeure en l'absence d'échéance établie dans l'acte constitutif de l'obligation ?",
+        "Response": "Selon l'article 269, en l'absence d'échéance établie, le débiteur n'est constitué en demeure que par une interpellation formelle du représentant légitime de ce dernier, qui doit exprimer la requête adressée au débiteur d'exécuter son obligation dans un délai raisonnable et la déclaration que, passé ce délai, le créancier se considérera comme dégagé en ce qui le concerne. (Article 269)"
+    },
+    {
+        "id": 267,
+        "Question": "Dans quels cas l'interpellation du créancier n'est-elle pas requise en vertu du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 270, l'interpellation du créancier n'est pas requise lorsque le débiteur a refusé formellement d'exécuter son obligation ou lorsque l'exécution est devenue impossible. (Article 270, Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 268,
+        "Question": "Quel est le moyen de mettre en demeure les héritiers d'un débiteur décédé pour l'exécution de l'obligation de leur auteur ?",
+        "Response": "Selon l'article 271, les héritiers ne sont constitués en demeure que par l'interpellation formelle à eux adressée par le créancier ou par le représentant de celui-ci, d'exécuter l'obligation de leur auteur. (Article 271)"
+    },
+    {
+        "id": 269,
+        "Question": "Quel est l'effet de l'interpellation du créancier si elle est faite à un moment ou dans un lieu où l'exécution n'est pas due?",
+        "Response": "L'interpellation du créancier n'a aucun effet si elle est faite à un moment ou dans un lieu où l'exécution n'est pas due, comme le précise l'article 272."
+    },
+    {
+        "id": 270,
+        "Question": "Quels sont les recours dont dispose le créancier lorsque le débiteur est en demeure ?",
+        "Response": "Selon l'article 273, le créancier a le droit de contraindre le débiteur à accomplir l'obligation si l'exécution en est possible, ou à défaut, de demander la résolution du contrat ainsi que des dommages-intérêts. (Article 273)"
+    },
+    {
+        "id": 271,
+        "Question": "Quels sont les effets de la stipulation d'une clause résolutoire dans un contrat?",
+        "Response": "En vertu de l'article 274, si les parties ont convenu que le contrat sera résolu dans les cas où l'une d'elles n'accomplirait pas ses engagements, la résolution du contrat s'opère de plein droit par le seul fait de l'inexécution. Cela signifie que la clause résolutoire peut entraîner la résolution automatique du contrat en cas d'inexécution de l'une des parties."
+    },
+    {
+        "id": 272,
+        "Question": "Quels sont les cas où le créancier peut être autorisé à exécuter lui-même l'obligation du débiteur en cas d'inexécution ?",
+        "Response": "Selon l'article 275, le créancier peut être autorisé à exécuter lui-même l'obligation du débiteur si l'obligation consiste en un fait dont l'accomplissement n'exige pas l'action personnelle du débiteur. Cependant, cette dépense ne pourra excéder ce qui est nécessaire pour obtenir l'exécution de l'obligation et devra être autorisée par le juge compétent si elle dépasse la somme de cent dinars. (Article 275)"
+    },
+    {
+        "id": 273,
+        "Question": "Quels sont les recours dont dispose le créancier en cas de non-respect d'une obligation de ne pas faire ?",
+        "Response": "Le créancier peut demander des dommages-intérêts et se faire autoriser à supprimer, aux dépens du débiteur, ce qui aurait été fait contrairement à l'engagement, comme le précise l'article 276 : « le créancier peut, en outre, se faire autoriser à supprimer, aux dépens du débiteur, ce qui aurait été fait contrairement à l'engagement »."
+    },
+    {
+        "id": 274,
+        "Question": "Quels sont les cas où les dommages-intérêts sont dus en vertu de l'article 277 du Code des obligations et des contrats tunisiens ?",
+        "Response": "Selon l'article 277, les dommages-intérêts sont dus « soit à raison de l'inexécution de l'obligation, soit à raison du retard dans l'exécution ». Il est donc possible de demander des dommages-intérêts en cas d'inexécution ou de retard dans l'exécution de l'obligation, même si le débiteur n'a pas agi de mauvaise foi. (Article 277)"
+    },
+    {
+        "id": 275,
+        "Question": "Quels sont les éléments qui composent les dommages-intérêts dus au créancier en cas d'inexécution de l'obligation ?",
+        "Response": "Selon l'article 278, les dommages-intérêts consistent en la perte effective que le créancier a éprouvée et le gain dont il a été privé, qui sont la conséquence directe de l'inexécution de l'obligation. (Article 278 du Code des obligations et des contrats tunisiens)"
+    },
+    {
+        "id": 276,
+        "Question": "Quels sont les droits du créancier lorsqu'il a traité pour le compte d'un tiers ?",
+        "Response": "Selon l'article 279, le créancier a le droit d'exercer une action en dommages et intérêts au nom du tiers pour lequel il a traité, pour les dommages éprouvés par ce dernier. « Si le créancier a traité pour le compte d'un tiers, il aura action du chef des dommages éprouvés par le tiers pour l'intérêt duquel il a traité »."
+    },
+    {
+        "id": 277,
+        "Question": "Quel est le degré de responsabilité du débiteur en cas de cas fortuit ou de force majeure?",
+        "Response": "Selon l'article 280, le débiteur en demeure répond du cas fortuit et de la force majeure, ce qui signifie qu'il est responsable de ces événements. (Article 280)"
+    },
+    {
+        "id": 278,
+        "Question": "Quel est le critère d'estimation de la valeur de la chose si le demandeur ne peut pas la prouver?",
+        "Response": "Si le demandeur ne fait pas la preuve de la valeur de la chose, l'estimation doit en être faite sur la description donnée par le défendeur, pourvu que cette description soit vraisemblable et corroborée par serment. (Article 281)"
+    },
+    {
+        "id": 279,
+        "Question": "Quels sont les cas où le débiteur n'est pas tenu de payer des dommages-intérêts en cas d'inexécution ou de retard?",
+        "Response": "Selon l'article 282, le débiteur n'est pas tenu de payer des dommages-intérêts si l'inexécution ou le retard proviennent d'une cause qui ne peut lui être imputée, telle que la force majeure, le cas fortuit ou la demeure du créancier."
+    },
+    {
+        "id": 280,
+        "Question": "Quels sont les critères pour qu'un événement soit considéré comme un cas de force majeure ?",
+        "Response": "Selon l'article 283, un cas de force majeure est un fait que l'homme ne peut prévenir et qui rend impossible l'exécution de l'obligation, à condition que le débiteur n'ait pas pu l'éviter en déployant toute diligence pour s'en prémunir. (Article 283)"
+    },
+    {
+        "id": 281,
+        "Question": "Quels sont les cas où le créancier est considéré en demeure selon le Code des obligations et des contrats tunisiens ?",
+        "Response": "Le créancier est en demeure lorsqu'il refuse, sans juste cause, de recevoir la prestation que le débiteur ou un tiers agissant en son nom, offre d'accomplir de la manière déterminée par le titre constitutif ou par la nature de l'obligation. (Article 284)"
+    },
+    {
+        "id": 282,
+        "Question": "Quels sont les cas où le créancier n'est pas considéré comme constitué en demeure ?",
+        "Response": "Selon l'article 285, le créancier n'est pas constitué en demeure lorsque, au moment où le débiteur offre d'accomplir son obligation, ce dernier n'est réellement pas en état de l'accomplir. Cela signifie que si le débiteur n'a pas les moyens de s'acquitter de son obligation, le créancier ne peut pas être considéré comme constitué en demeure. (Article 285)"
+    },
+    {
+        "id": 283,
+        "Question": "Quels sont les cas où le refus momentané de recevoir la chose ne constitue pas le créancier en demeure ?",
+        "Response": "Selon l'article 286, le refus momentané de recevoir la chose ne constitue pas le créancier en demeure lorsque l'échéance de l'obligation n'est pas déterminée ou lorsque le débiteur a le droit de s'acquitter avant le terme établi. ( Article 286, alinéa 1 )"
+    },
+    {
+        "id": 284,
+        "Question": "Quels sont les risques encourus par le créancier si la chose se perd ou se détériore après qu'il a été constitué en demeure ?",
+        "Response": "Selon l'article 287, à partir du moment où le créancier est constitué en demeure, la perte ou la détérioration de la chose sont à ses risques, et le débiteur ne répond plus que de son dol et de sa faute lourde."
+    },
+    {
+        "id": 285,
+        "Question": "Quels sont les frais que le débiteur est tenu de restituer au créancier en cas de demeure ?",
+        "Response": "Selon l'article 288, le débiteur ne doit restituer que les frais qu'il a réellement perçus pendant la demeure du créancier, ainsi que les dépenses nécessaires qu'il a dû faire pour la conservation et la garde de la chose, et les frais des offres par lui faites."
+    },
+    {
+        "id": 286,
+        "Question": "Quels sont les moyens pour un débiteur de se libérer de son obligation en cas de refus du créancier?",
+        "Response": "Selon l'article 289, si l'objet de l'obligation est une somme d'argent, le débiteur peut se libérer en consignant la somme offerte dans le dépôt indiqué par le tribunal, et si l'objet de l'obligation est une quantité de choses qui se consomment par l'usage ou un corps déterminé par son individualité, le débiteur peut se libérer en consignant ces choses dans le dépôt indiqué par le tribunal du lieu de l'exécution."
+    },
+    {
+        "id": 287,
+        "Question": "Quels sont les effets d'une offre de paiement faite par le débiteur en temps opportun pour se libérer de son obligation ?",
+        "Response": "Selon l'article 290, si l'offre a été faite en temps opportun et dans les conditions déterminées par la convention ou par l'usage des lieux, et si elle a été dûment constatée au moment même, le débiteur aura recours contre le créancier à concurrence de la somme qui lui aurait été due s'il avait accompli son engagement. (Article 290)"
+    },
+    {
+        "id": 288,
+        "Question": "Quels sont les cas où l'offre réelle n'est pas nécessaire de la part du débiteur ?",
+        "Response": "Selon l'article 291, l'offre réelle n'est pas nécessaire lorsque le créancier a déjà déclaré qu'il refuse de recevoir l'exécution de l'obligation (point 1) ou lorsque le concours du créancier est nécessaire pour l'accomplissement de l'obligation et que le créancier s'abstient de le donner (point 2). Article 291."
+    },
+    {
+        "id": 289,
+        "Question": "Quels sont les cas où le débiteur est affranchi de la nécessité de faire des offres réelles et peut se libérer en consignant ce qu'il doit ?",
+        "Response": "Selon l'article 292, le débiteur est affranchi de la nécessité de faire des offres réelles et peut se libérer en consignant ce qu'il doit notamment lorsque le créancier est incertain ou inconnu, ou lorsque pour un motif dépendant de la personne du créancier, le débiteur ne peut pas accomplir son obligation ou ne peut l'accomplir avec sécurité. (Article 292)"
+    },
+    {
+        "id": 290,
+        "Question": "Quels sont les éléments nécessaires pour que les offres réelles soient considérées comme valables?",
+        "Response": "Selon l'article 293, pour que les offres réelles soient valables, il faut que six conditions soient réunies, notamment que l'offre soit faite au créancier ayant la capacité de recevoir, que le terme soit échu, que l'offre soit de la totalité de la prestation exigible, etc. (Article 293)."
+    },
+    {
+        "id": 291,
+        "Question": "Quel est l'effet de la consignation sur les obligations du débiteur en cas de demeure?",
+        "Response": "Selon l'article 294, la consignation ne libère le débiteur des conséquences de sa demeure que pour l'avenir, laissant subsister à sa charge les effets de la demeure acquis au jour de la consignation. (Article 294)"
+    },
+    {
+        "id": 292,
+        "Question": "Quels sont les cas où le débiteur d'une chose mobilière peut se faire autoriser à vendre la chose offerte pour le compte du créancier ?",
+        "Response": "Selon l'article 295, le débiteur peut se faire autoriser à vendre la chose offerte pour le compte du créancier dans les cas suivants : 's'il y a péril en la demeure ; lorsque les frais de la conservation de la chose dépasseraient sa valeur ; lorsque la chose n'est pas susceptible de consignation.' (Article 295)"
+    },
+    {
+        "id": 293,
+        "Question": "Quels sont les cas où la notification de la consignation au créancier peut être omise ?",
+        "Response": "Selon l'article 296, la notification peut être omise 'dans les cas où elle serait superflue ou impossible, aux termes des articles 291 et 292, ci-dessus.'"
+    },
+    {
+        "id": 294,
+        "Question": "Quels sont les effets de la consignation sur les risques et les intérêts dus au créancier ?",
+        "Response": "En vertu de l'article 297, à partir du jour de la consignation, la chose consignée demeure aux risques du créancier, qui jouit également des fruits, et les intérêts cessent de courir. (Article 297)"
+    },
+    {
+        "id": 295,
+        "Question": "Quels sont les effets du retrait de la consignation par le débiteur avant son acceptation par le créancier ?",
+        "Response": "Selon l'article 298, en cas de retrait de la consignation, la dette renaît avec les privilèges et hypothèques qui y étaient attachés et les codébiteurs ou cautions ne sont point libérés. (Article 298)"
+    },
+    {
+        "id": 296,
+        "Question": "Dans quelles conditions le débiteur perd-il la faculté de retirer sa consignation ?",
+        "Response": "Selon l'article 299, le débiteur n'a plus la faculté de retirer sa consignation lorsque 'il a obtenu un jugement passé en force de chose jugée, qui a déclaré ses offres et sa consignation bonnes et valables' (alinéa 1) ou 'lorsqu'il a déclaré qu'il renonçait au droit de retirer sa consignation' (alinéa 2). (Article 299)"
+    }
+]
